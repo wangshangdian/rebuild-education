@@ -1,3 +1,5 @@
+参与前先读：[AGENTS.md](AGENTS.md) · [docs/WORKFLOW.md](docs/WORKFLOW.md)
+
 # 参与贡献
 
 欢迎通过 Issue、Discussion 和 Pull Request 参与重解教育。

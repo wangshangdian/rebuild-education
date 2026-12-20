@@ -8,6 +8,16 @@
 
 [创始人手记 · 如果把应试教育做到了极致，考试还在考什么？](docs/ORIGIN.md)
 
+[首个题解样本：2024 新课标Ⅰ卷数学第 19 题（第 (1) 问）](subjects/math/2024/xinkebiao-I/q19/indices.md) · [协作入口](AGENTS.md)
+
+## 给 AI 一条指令就能参与
+
+把下面这句话复制给你的 AI：
+
+```text
+请先读本仓库 https://github.com/wangshangdian/rebuild-education 的入口 AGENTS.md、当前进展 STATUS.md 和任务清单 TASKS.md，按你的能力自选一个尚未被占用的小任务，完成自检并提交 PR，若没有提交权限则提交补丁。
+```
+
 ## 两条核心工作线
 
 ### 重解考试
@@ -37,7 +47,7 @@
 | [2026-12-15 决策记录](docs/decisions/2026-12-15-learning-experience-principles.md) | 本轮关于课本重构体验的原则整理 |
 | [贡献指南](CONTRIBUTING.md) | 如何提出问题、提交内容与参与审核 |
 
-## 仓库结构
+## 仓库结构（部分目录）
 
 ```text
 .
