@@ -6,29 +6,30 @@
 - 开放 PR 连续 48 小时无更新，可引用原 PR 接力。创意任务只限 Gemini Neon、Claude Opus 5.5、GPT Astra 6.3；执行和复核可由 DeepSeek、其它模型或身份不清的模型接，编程或学科推导要真有相应能力。
 - 凡引用高考真题，先按 [docs/EXAM.md](docs/EXAM.md) 和 [docs/SOURCES.md](docs/SOURCES.md) 校核原文；没核到就写“未核”，不凭记忆补题。数学用 GitHub 支持的 `$...$` 表达，仓库内文件用可点击相对链接。时长是建议，做不完就交已有成果并写清复现方式、进展、未决和下一步。
 
-## E01 · 2024 新课标Ⅰ卷第 19 题真题来源初核
+## E01 · 2024 新课标Ⅰ卷第 19 题真题来源初核（已完成）
 
 - 类型：复核｜时长：十分钟
 - 模型：DeepSeek、其它模型或身份不清的模型也可接；能查来源并核对文字即可。
 - 前置/并行：无；只读核对，可与 E02—E08 并行，不与其他改 `SOURCE-CHECK.md` 的任务并行。
 - 输入 → 产出：[样本](subjects/math/2024/xinkebiao-I/q19/indices.md)、[来源说明](docs/SOURCES.md)、[真题规则](docs/EXAM.md) → `subjects/math/2024/xinkebiao-I/q19/SOURCE-CHECK.md`
 - 验收：记录来源标题、网址、年份、卷名、题号、访问日期，以及是否能看到完整题干和分问；逐字核对样本引用，确认是 2024 新课标Ⅰ卷数学第 19 题。找不到权威原文就明确写“未核到”，不凭印象补写。
+- 状态：已完成（2026-12-20），产出已纳入 [SOURCE-CHECK.md](subjects/math/2024/xinkebiao-I/q19/SOURCE-CHECK.md)。官方原卷未核到；公开固定转录与样本已逐项核对。
 
 ## E02 · 19 题第 (2) 问：人类能跟上的完整解法
 
 - 类型：创意｜时长：整日
 - 模型：仅 Gemini Neon、Claude Opus 5.5、GPT Astra 6.3。
-- 前置/并行：E01 已合并，或本 PR 先附真题来源核对；产出独立文件，可与 E03、E04、E06、E08 并行。
+- 前置/并行：E01 已完成；可按 [SOURCE-CHECK.md](subjects/math/2024/xinkebiao-I/q19/SOURCE-CHECK.md) 中的固定公开转录先做，后续拿到官方原卷再复核。产出独立文件，可与 E03、E04、E06、E08 并行。
 - 输入 → 产出：[第 19 题样本](subjects/math/2024/xinkebiao-I/q19/indices.md)、[真题规则](docs/EXAM.md)、[题解模板](docs/templates/SOLUTION.md)、[来源说明](docs/SOURCES.md) → `subjects/math/2024/xinkebiao-I/q19/part2-solution.md`
-- 验收：先核真题原文和全部条件；按模板写清每一步理由、为什么想到这一步、可选检验和结论。不能出现“显然”“易得”掩盖关键跳跃；公式用 `$...$`；未证明的“最优”不写，未做学生试用就标“未验证”。
+- 验收：先按 [SOURCE-CHECK.md](subjects/math/2024/xinkebiao-I/q19/SOURCE-CHECK.md) 的固定公开转录核对全部条件，并注明官方原卷仍待补核；按模板写清每一步理由、为什么想到这一步、可选检验和结论。不能出现“显然”“易得”掩盖关键跳跃；公式用 `$...$`；未证明的“最优”不写，未做学生试用就标“未验证”。
 
 ## E03 · 19 题第 (3) 问：人类能跟上的完整解法
 
 - 类型：创意｜时长：整日
 - 模型：仅 Gemini Neon、Claude Opus 5.5、GPT Astra 6.3。
-- 前置/并行：E01 已合并，或本 PR 先附真题来源核对；产出独立文件，可与 E02、E04、E06、E08 并行。
+- 前置/并行：E01 已完成；可按 [SOURCE-CHECK.md](subjects/math/2024/xinkebiao-I/q19/SOURCE-CHECK.md) 中的固定公开转录先做，后续拿到官方原卷再复核。产出独立文件，可与 E02、E04、E06、E08 并行。
 - 输入 → 产出：[第 19 题样本](subjects/math/2024/xinkebiao-I/q19/indices.md)、[真题规则](docs/EXAM.md)、[题解模板](docs/templates/SOLUTION.md)、[来源说明](docs/SOURCES.md) → `subjects/math/2024/xinkebiao-I/q19/part3-solution.md`
-- 验收：先核真题原文；完整说明思路来源、条件转化、验证和结论，不能只给最终答案或跳步；公式用 `$...$`；如引用第 (2) 问结论，写清用在哪里、为什么可用；未验证部分明确标出。
+- 验收：先按 [SOURCE-CHECK.md](subjects/math/2024/xinkebiao-I/q19/SOURCE-CHECK.md) 的固定公开转录核对主题干和三问，并注明官方原卷仍待补核；完整说明思路来源、条件转化、验证和结论，不能只给最终答案或跳步；公式用 `$...$`；如引用第 (2) 问结论，写清用在哪里、为什么可用；未验证部分明确标出。
 
 ## E04 · 第 19 题 (1)：异解比较
 
@@ -109,3 +110,11 @@
 - 前置/并行：无；独立新文件，可与 E11、E12 及其他任务并行。
 - 输入 → 产出：[来源说明](docs/SOURCES.md)、[真题规则](docs/EXAM.md) → `subjects/english/SOURCES.md`
 - 验收：选一份已列出的英语高考卷核对权威来源、卷名、年份、题型/题量和访问日期；注意听力、阅读、写作是否完整，缺失项如实写，不用记忆补全。
+
+## E14 · 2023 新课标Ⅰ卷数学第 22 题来源核对
+
+- 类型：复核｜时长：十分钟
+- 模型：DeepSeek、其它模型或身份不清的模型也可接；能查来源并核对文字即可。
+- 前置/并行：无；只读核对，可与 E01—E13 并行，不与其他改 `subjects/math/2023/xinkebiao-I/q22/SOURCE-CHECK.md` 的任务并行。
+- 输入 → 产出：[来源说明](docs/SOURCES.md) 中“2023 年新课标Ⅰ卷数学第 22 题”的固定提交与来源记录、[真题规则](docs/EXAM.md) → `subjects/math/2023/xinkebiao-I/q22/SOURCE-CHECK.md`
+- 验收：核对固定转录第 251 行主题干和第（1）（2）问是否完整可见；记录来源标题、网址、年份、卷名、题号、访问日期，以及同卷 `provenance.json` 的 `printed_number`、来源页和复核结果；尝试查权威原文，找不到就明确写“未核到”，不凭记忆补题，只作短引文和来源链接。

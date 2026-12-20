@@ -4,7 +4,7 @@
 
 这六个座位可以看成等差数列的六项 $a_1,a_2,\ldots,a_6$。座位起初等距，对应原数列的公差不为零，拿掉两把椅子就是删去两项，剩下四把仍等距就是剩下四项还能构成等差数列。把座位换回数学语言，题目问的就是下面这件事。
 
-出处链接（不剧透，完整来源核对与状态说明见文末）[固定题面（第 217 行）](https://github.com/LightYourJourney/gaokao-math-latex/blob/5646be9aceee4ce8cad139531d88b7f338b4f472/docs/exams/2024_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A0%E5%8D%B7/questions.tex#L217)
+出处链接（不剧透，完整来源核对与状态说明见文末）[公开固定转录（第 217 行）](https://github.com/LightYourJourney/gaokao-math-latex/blob/5646be9aceee4ce8cad139531d88b7f338b4f472/docs/exams/2024_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A0%E5%8D%B7/questions.tex#L217)
 
 ## 1. 题目在说什么
 
@@ -329,14 +329,10 @@ $$
 
 ### 11.1 公开来源核对
 
-本题题面以公开仓库固定提交中的 LaTeX 转录为主，另有三处公开网页作为辅助旁证。
+本题题面只采用固定提交中的公开 LaTeX 转录，不再引用公开网页、题库或自媒体摘要作为旁证。完整核对、逐项对照和证据边界见 [SOURCE-CHECK.md](SOURCE-CHECK.md)。
 
-- [LightYourJourney/gaokao-math-latex 的 2024_新高考Ⅰ卷 questions.tex 第 217 行](https://github.com/LightYourJourney/gaokao-math-latex/blob/5646be9aceee4ce8cad139531d88b7f338b4f472/docs/exams/2024_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A0%E5%8D%B7/questions.tex#L217)是本页采用的固定题面出处。该链接指向公开仓库在固定提交 `5646be9aceee4ce8cad139531d88b7f338b4f472` 中的 LaTeX 转录文本，性质属于公开转录题面，供检索和引用。同卷 [provenance.json](https://github.com/LightYourJourney/gaokao-math-latex/blob/5646be9aceee4ce8cad139531d88b7f338b4f472/docs/exams/2024_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A0%E5%8D%B7/provenance.json)记录印刷题号为 19、来源 PDF 第 2 页、转录复核结果为 passed。仓库自己的转录、排版等按 CC BY 4.0 发布，原题权利仍归原命题方或出版方。完整取用说明见 [SOURCES.md](../../../../../docs/SOURCES.md)。
-- [博客园《2024年新高考一卷数学第19题答案解析》](https://www.cnblogs.com/qinchenhao/p/18240720.html)给出了完整题干，并把第（1）问答案写为 $(1,2),(1,6),(5,6)$。
-- [百度教育题库条目](https://easylearn.baidu.com/edu-page/tiangong/questiondetail?id=1848554128982818642&fr=search)的检索摘要把试卷标为“2024 新课标 I 卷”，题号为第 19 题，第（1）问答案同样是 $(1,2),(1,6),(5,6)$。
-- [知乎《2024新课标I卷数学高考压轴题-可分数列详细解题过程》](https://zhuanlan.zhihu.com/p/702439981)的检索摘要载有同一题面、同一定义和同一组答案。
-
-题面主来源是公开 GitHub 仓库的 LaTeX 转录，其余三处属于公开题库、个人博客和知乎文章。本页只摘与第（1）问有关的信息，配合原创讲解使用，属于短题意转述。
+- [LightYourJourney/gaokao-math-latex 的 2024_新高考Ⅰ卷 questions.tex 第 217 行](https://github.com/LightYourJourney/gaokao-math-latex/blob/5646be9aceee4ce8cad139531d88b7f338b4f472/docs/exams/2024_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A0%E5%8D%B7/questions.tex#L217)是本页唯一的题面引用。它指向公开仓库在固定提交 `5646be9aceee4ce8cad139531d88b7f338b4f472` 中的 LaTeX 转录文本，不是官方原卷。同卷 [provenance.json](https://github.com/LightYourJourney/gaokao-math-latex/blob/5646be9aceee4ce8cad139531d88b7f338b4f472/docs/exams/2024_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A0%E5%8D%B7/provenance.json)记录印刷题号为 19、来源 PDF 第 2 页、转录复核结果为 passed。仓库自己的转录、排版等按 CC BY 4.0 发布，原题权利仍归原命题方或出版方。完整取用说明见 [SOURCES.md](../../../../../docs/SOURCES.md)。
+- 本次未核到可公开打开的教育部教育考试院 2024 年原卷、扫描件或官方完整题面。本页正文是与固定转录对应的短题意转述，不是逐字抄录；官方原卷后续补核。
 
 ### 11.2 档案卡
 
@@ -347,11 +343,11 @@ $$
 | 方案名 | 反转留下的四项，用等距钉子看下标 |
 | 目标学习者 | 已学等差数列基本概念、知道正整数的学生 |
 | 内容状态 | Draft，只完成第（1）问 |
-| 证据状态 | 公开来源与数学推导已核对，尚无学生实测，待独立复核 |
+| 证据状态 | 公开固定转录与数学推导已核对；官方原卷未核到；尚无学生实测，待独立复核 |
 | 竞逐榜单 | 暂不参榜，缺少真实用时与学习者记录 |
 | 同题其他方案 | 暂无 |
-| 来源与授权 | 固定提交的 LaTeX 转录题面为主，公开网页旁证，只作来源链接、短题意转述与原创讲解 |
+| 来源与授权 | 仅采用固定提交的 LaTeX 转录题面；核对见 [SOURCE-CHECK.md](SOURCE-CHECK.md)。只作来源链接、短题意转述与原创讲解 |
 
 ### 11.3 本页实际记录了什么
 
-本页记录了公开来源的题面核对、只看下标的推导、15 个删除对的逐项核对，以及 7 格变式和 10 盏灯迁移题的计数。文中的错解是教学预判，自测反馈是按答案完整程度给出的提示。当前为作者自审的 Draft，独立复核和学生实测留待后续。学生用时、得分、访谈或试测结果目前留空，等真实使用后再据实补记。
+本页采用固定公开转录并记录了只看下标的推导、15 个删除对的逐项核对，以及 7 格变式和 10 盏灯迁移题的计数。文中的错解是教学预判，自测反馈是按答案完整程度给出的提示。当前为作者自审的 Draft，独立复核和学生实测留待后续。学生用时、得分、访谈或试测结果目前留空，等真实使用后再据实补记。
