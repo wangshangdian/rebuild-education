@@ -1,0 +1,3 @@
+{
+  "install": "sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true; if ! command -v rsvg-convert >/dev/null 2>&1 || ! command -v xmllint >/dev/null 2>&1 || ! command -v pdftotext >/dev/null 2>&1; then SUDO=\"\"; command -v sudo >/dev/null 2>&1 && SUDO=\"sudo\"; $SUDO apt-get update -qq && $SUDO env DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends librsvg2-bin libxml2-utils poppler-utils; fi; python3 -c 'import sympy' 2>/dev/null || python3 -m pip install -q sympy"
+}
