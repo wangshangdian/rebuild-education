@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 624" width="1200" height="624" role="img" aria-labelledby="title desc">
+  <title id="title">物质的量四向定量桥梁与容量瓶定容视线误差几何图解</title>
+  <desc id="desc">左栏以物质的量 n 为中心，结合 2.3 g 金属钠与水反应的实例，展示质量 m、微粒数 N、标况气体体积 V 与溶液浓度 c 之间的换算公式及模型边界，并标注 SI 基本单位身份；右栏用俯视、平视、仰视三条视线几何光路直观解释容量瓶定容误差与 c=n/V 的因果关系。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .header-bg { fill: #0f172a; }
+      .header-title { font-family: "Noto Sans CJK SC", sans-serif; font-size: 20px; font-weight: 700; fill: #ffffff; }
+      .header-sub { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 12; }
+      .panel-head-l { fill: #ecfdf5; stroke: #a7f3d0; stroke-width: 1; }
+      .panel-head-r { fill: #eff6ff; stroke: #bfdbfe; stroke-width: 1; }
+      .h1 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 15.5px; font-weight: 700; }
+      .h2 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 13px; font-weight: 700; }
+      .sub { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; fill: #475569; }
+      .txt { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; fill: #334155; }
+      .tiny { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11px; }
+      .math { font-family: "Noto Serif CJK SC", Georgia, serif; font-size: 12.5px; font-weight: 700; }
+      .white { fill: #ffffff; }
+    </style>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect class="bg" x="0" y="0" width="1200" height="624"/>
+
+  <!-- Top Header -->
+  <rect class="header-bg" x="0" y="0" width="1200" height="62"/>
+  <text class="header-title" x="24" y="29">物质的量（n）：连接宏观天平与微观粒子的定量桥梁</text>
+  <text class="header-sub" x="24" y="49">所有化学计量先换算到中央枢纽 n（mol）；定容视线误差直接画几何光路，不必死背口诀</text>
+
+  <!-- ==================== LEFT PANEL: MOLE BRIDGE ==================== -->
+  <rect class="panel" x="20" y="76" width="732" height="528"/>
+  <rect class="panel-head-l" x="20" y="76" width="732" height="54" rx="12"/>
+  <rect fill="#ecfdf5" x="21" y="116" width="730" height="14"/>
+  <line x1="20" y1="130" x2="752" y2="130" stroke="#a7f3d0" stroke-width="1"/>
+  <text class="h1" x="38" y="100" fill="#047857">一、以物质的量 n 为中心的四向定量桥梁</text>
+  <text class="sub" x="38" y="120">贯穿实例：2.3 g 金属钠投入足量水（2Na + 2H₂O = 2NaOH + H₂↑）</text>
+
+  <!-- Four Corner Cards -->
+  <!-- Top-Left: Mass m -->
+  <rect x="38" y="148" width="236" height="114" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="38" y="148" width="236" height="28" rx="10" fill="#2563eb"/>
+  <rect fill="#2563eb" x="38" y="166" width="236" height="10"/>
+  <text class="h2 white" x="156" y="167" text-anchor="middle">宏观质量 m（g）</text>
+  <text class="tiny" x="52" y="196" fill="#1e3a8a" font-weight="700">工具：天平直接称量</text>
+  <text class="tiny" x="52" y="216" fill="#334155">公式：m = n · M　（M 单位 g/mol）</text>
+  <rect x="50" y="226" width="212" height="26" rx="5" fill="#dbeafe"/>
+  <text class="tiny" x="156" y="243" text-anchor="middle" fill="#1d4ed8" font-weight="700">实例：2.3 g Na ÷ 23 = 0.10 mol</text>
+
+  <!-- Top-Right: Particle Count N -->
+  <rect x="498" y="148" width="236" height="114" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="498" y="148" width="236" height="28" rx="10" fill="#7c3aed"/>
+  <rect fill="#7c3aed" x="498" y="166" width="236" height="10"/>
+  <text class="h2 white" x="616" y="167" text-anchor="middle">微观粒子数 N（个）</text>
+  <text class="tiny" x="512" y="196" fill="#4c1d95" font-weight="700">常数：Nₐ ≈ 6.02 × 10²³ mol⁻¹</text>
+  <text class="tiny" x="512" y="216" fill="#334155">公式：N = n · Nₐ　（须指明微粒）</text>
+  <rect x="510" y="226" width="212" height="26" rx="5" fill="#ede9fe"/>
+  <text class="tiny" x="616" y="243" text-anchor="middle" fill="#6d28d9" font-weight="700">实例：0.10 mol → 6.02 × 10²² 个 Na</text>
+
+  <!-- Bottom-Left: Gas Volume V (STP) -->
+  <rect x="38" y="408" width="236" height="128" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="38" y="408" width="236" height="28" rx="10" fill="#d97706"/>
+  <rect fill="#d97706" x="38" y="426" width="236" height="10"/>
+  <text class="h2 white" x="156" y="427" text-anchor="middle">气体体积 V（L）</text>
+  <text class="tiny" x="52" y="454" fill="#92400e" font-weight="700">标况 STP：Vₘ ≈ 22.4 L/mol</text>
+  <text class="tiny" x="52" y="473" fill="#334155">公式：V = n · Vₘ（由分子间距决定）</text>
+  <rect x="50" y="482" width="212" height="22" rx="5" fill="#fef3c7"/>
+  <text class="tiny" x="156" y="497" text-anchor="middle" fill="#b45309" font-weight="700">实例：0.05 mol H₂ → 1.12 L (STP)</text>
+  <text class="tiny" x="156" y="525" text-anchor="middle" fill="#b91c1c" font-weight="700">边界：仅限气体 + 0℃、101 kPa</text>
+
+  <!-- Bottom-Right: Solution Concentration c -->
+  <rect x="498" y="408" width="236" height="128" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="498" y="408" width="236" height="28" rx="10" fill="#059669"/>
+  <rect fill="#059669" x="498" y="426" width="236" height="10"/>
+  <text class="h2 white" x="616" y="427" text-anchor="middle">物质的量浓度 c（mol/L）</text>
+  <text class="tiny" x="512" y="454" fill="#065f46" font-weight="700">定义：c = n(溶质) / V(溶液)</text>
+  <text class="tiny" x="512" y="473" fill="#334155">稀释：c₁V₁ = c₂V₂（溶质 n 不变）</text>
+  <rect x="510" y="482" width="212" height="22" rx="5" fill="#d1fae5"/>
+  <text class="tiny" x="616" y="497" text-anchor="middle" fill="#047857" font-weight="700">实例：0.10 mol / 0.1 L = 1.0 mol/L</text>
+  <text class="tiny" x="616" y="525" text-anchor="middle" fill="#065f46" font-weight="700">边界：V 为溶液总体积，非溶剂水</text>
+
+  <!-- Central Hub: n (mol) -->
+  <rect x="302" y="290" width="168" height="90" rx="16" fill="#047857" stroke="#064e3b" stroke-width="2"/>
+  <text class="h1 white" x="386" y="318" text-anchor="middle">物质的量 n</text>
+  <text class="h2" x="386" y="341" text-anchor="middle" style="fill:#a7f3d0;">单位：摩尔（mol）</text>
+  <text class="tiny" x="386" y="364" text-anchor="middle" style="fill:#ecfdf5;">方程式计量数之比 = n 之比</text>
+
+  <!-- Four Connector Arrows with Conversion Labels -->
+  <!-- TL <-> Center -->
+  <line x1="276" y1="248" x2="314" y2="286" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
+  <rect x="190" y="274" width="98" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text class="tiny" x="239" y="288" text-anchor="middle" fill="#1d4ed8" font-weight="700">↘ ÷M ｜ ↖ ×M</text>
+
+  <!-- TR <-> Center -->
+  <line x1="496" y1="248" x2="458" y2="286" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowPurple)" marker-start="url(#arrowPurple)"/>
+  <rect x="484" y="274" width="104" height="20" rx="5" fill="#ffffff" stroke="#c4b5fd" stroke-width="1"/>
+  <text class="tiny" x="536" y="288" text-anchor="middle" fill="#6d28d9" font-weight="700">↗ ×Nₐ ｜ ↙ ÷Nₐ</text>
+
+  <!-- BL <-> Center -->
+  <line x1="276" y1="418" x2="314" y2="382" stroke="#d97706" stroke-width="2" marker-end="url(#arrowAmber)" marker-start="url(#arrowAmber)"/>
+  <rect x="184" y="378" width="106" height="20" rx="5" fill="#ffffff" stroke="#fcd34d" stroke-width="1"/>
+  <text class="tiny" x="237" y="392" text-anchor="middle" fill="#b45309" font-weight="700">↙ ×Vₘ ｜ ↗ ÷Vₘ</text>
+
+  <!-- BR <-> Center -->
+  <line x1="496" y1="418" x2="458" y2="382" stroke="#059669" stroke-width="2" marker-end="url(#arrowEmerald)" marker-start="url(#arrowEmerald)"/>
+  <rect x="484" y="378" width="98" height="20" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1"/>
+  <text class="tiny" x="533" y="392" text-anchor="middle" fill="#047857" font-weight="700">↘ ÷V ｜ ↖ ×V</text>
+
+  <!-- Bottom SI Identity Bar inside Left Panel -->
+  <rect x="38" y="550" width="696" height="40" rx="8" fill="#0f172a"/>
+  <text class="tiny white" x="386" y="568" text-anchor="middle" font-weight="700">SI 国际单位制 7 个基本单位（数理化共用）：长度 m · 质量 kg · 时间 s（物理）｜ 物质的量 mol（化学）</text>
+  <text class="tiny" x="386" y="584" text-anchor="middle" style="fill:#93c5fd;">从 1 个原子到 6.02 × 10²³ 跨越 23 个数量级——后续数学「对数」将专门把这类大数压回标尺</text>
+
+  <!-- ==================== RIGHT PANEL: VOLUMETRIC FLASK MENISCUS ==================== -->
+  <rect class="panel" x="770" y="76" width="410" height="528"/>
+  <rect class="panel-head-r" x="770" y="76" width="410" height="54" rx="12"/>
+  <rect fill="#eff6ff" x="771" y="116" width="408" height="14"/>
+  <line x1="770" y1="130" x2="1180" y2="130" stroke="#bfdbfe" stroke-width="1"/>
+  <text class="h1" x="788" y="100" fill="#1d4ed8">二、容量瓶定容误差：画视线即推清</text>
+  <text class="sub" x="788" y="120">溶质 n 不变，只盯公式 c = n / V 中的实际液面体积 V</text>
+
+  <!-- Row 1: Looking Down (俯视 -> V small -> c large) -->
+  <rect x="788" y="146" width="374" height="114" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+  <!-- Flask neck drawing -->
+  <rect x="824" y="162" width="44" height="84" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+  <!-- Liquid below mark (bottom of meniscus at x=846, y=210) -->
+  <path d="M 825 205 Q 846 215 867 205 L 867 245 L 825 245 Z" fill="#93c5fd" opacity="0.65"/>
+  <path d="M 825 205 Q 846 215 867 205" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Scale mark -->
+  <line x1="818" y1="196" x2="874" y2="196" stroke="#dc2626" stroke-width="2"/>
+  <text class="tiny" x="815" y="199" text-anchor="end" fill="#dc2626" font-weight="700">标线</text>
+  <!-- Eye high on right -->
+  <ellipse cx="920" cy="166" rx="10" ry="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+  <circle cx="918" cy="166" r="2.8" fill="#dc2626"/>
+  <!-- Sightline collinear through (910,166) -> (868,196) -> (846,210) -->
+  <line x1="910" y1="166" x2="846" y2="210" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Explanation text -->
+  <text class="h2" x="946" y="172" fill="#b91c1c">① 俯视（眼睛偏高）</text>
+  <text class="tiny" x="946" y="194" fill="#334155">斜向下看，提前以为对齐刻度</text>
+  <text class="tiny" x="946" y="214" fill="#334155">实际凹液面停在刻度线下方</text>
+  <rect x="946" y="224" width="204" height="24" rx="5" fill="#fee2e2"/>
+  <text class="tiny" x="1048" y="240" text-anchor="middle" fill="#991b1b" font-weight="700">实际 V 偏小 ⇒ c = n/V 偏大</text>
+
+  <!-- Row 2: Eye Level (平视 -> V exact -> c exact) -->
+  <rect x="788" y="272" width="374" height="114" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+  <!-- Flask neck drawing -->
+  <rect x="824" y="288" width="44" height="84" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+  <!-- Liquid tangent to mark -->
+  <path d="M 825 316 Q 846 326 867 316 L 867 371 L 825 371 Z" fill="#93c5fd" opacity="0.65"/>
+  <path d="M 825 316 Q 846 326 867 316" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Scale mark at y=321 (tangent to meniscus bottom) -->
+  <line x1="818" y1="321" x2="874" y2="321" stroke="#059669" stroke-width="2"/>
+  <text class="tiny" x="815" y="324" text-anchor="end" fill="#059669" font-weight="700">标线</text>
+  <!-- Eye level -->
+  <ellipse cx="920" cy="321" rx="10" ry="6" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="917" cy="321" r="2.8" fill="#059669"/>
+  <line x1="910" y1="321" x2="846" y2="321" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <!-- Explanation text -->
+  <text class="h2" x="946" y="298" fill="#047857">② 平视（正确定容）</text>
+  <text class="tiny" x="946" y="320" fill="#334155">视线水平，凹液面最低处</text>
+  <text class="tiny" x="946" y="340" fill="#334155">与刻度线恰好相切</text>
+  <rect x="946" y="350" width="204" height="24" rx="5" fill="#d1fae5"/>
+  <text class="tiny" x="1048" y="366" text-anchor="middle" fill="#065f46" font-weight="700">实际 V 准确 ⇒ c = n/V 准确</text>
+
+  <!-- Row 3: Looking Up (仰视 -> V large -> c small) -->
+  <rect x="788" y="398" width="374" height="114" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <!-- Flask neck drawing -->
+  <rect x="824" y="414" width="44" height="84" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+  <!-- Liquid above mark (bottom of meniscus at x=846, y=440) -->
+  <path d="M 825 435 Q 846 445 867 435 L 867 497 L 825 497 Z" fill="#93c5fd" opacity="0.65"/>
+  <path d="M 825 435 Q 846 445 867 435" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Scale mark below meniscus -->
+  <line x1="818" y1="454" x2="874" y2="454" stroke="#2563eb" stroke-width="2"/>
+  <text class="tiny" x="815" y="457" text-anchor="end" fill="#2563eb" font-weight="700">标线</text>
+  <!-- Eye low on right -->
+  <ellipse cx="920" cy="484" rx="10" ry="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <circle cx="918" cy="484" r="2.8" fill="#2563eb"/>
+  <!-- Sightline collinear through (910,484) -> (868,454) -> (846,440) -->
+  <line x1="910" y1="484" x2="846" y2="440" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Explanation text -->
+  <text class="h2" x="946" y="424" fill="#1d4ed8">③ 仰视（眼睛偏低）</text>
+  <text class="tiny" x="946" y="446" fill="#334155">斜向上看，多加水才觉对齐</text>
+  <text class="tiny" x="946" y="466" fill="#334155">实际凹液面已升至刻度上方</text>
+  <rect x="946" y="476" width="204" height="24" rx="5" fill="#dbeafe"/>
+  <text class="tiny" x="1048" y="492" text-anchor="middle" fill="#1e40af" font-weight="700">实际 V 偏大 ⇒ c = n/V 偏小</text>
+
+  <!-- Bottom Volumetric Flask Rules -->
+  <rect x="788" y="526" width="374" height="64" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text class="h2" x="975" y="548" text-anchor="middle" fill="#0f172a">容量瓶三条操作红线</text>
+  <text class="tiny" x="975" y="567" text-anchor="middle" fill="#334155">不溶解 · 不加热 · 不久存（热胀冷缩会毁掉精密刻度）</text>
+  <text class="tiny" x="975" y="583" text-anchor="middle" fill="#64748b">选瓶原则：只能选定额规格（如配 480 mL 须用 500 mL 瓶）</text>
+</svg>

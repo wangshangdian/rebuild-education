@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 636" width="1200" height="636" role="img" aria-labelledby="title desc">
+  <title id="title">氯元素价—类二维坐标图与实验室制取干燥纯净氯气四联装置因果拆解</title>
+  <desc id="desc">左栏以物质类别为横轴、氯元素化合价为纵轴，展示从 -1 价到 +7 价的氯核心物种及其歧化与归中转化关系；右栏展示二氧化锰与浓盐酸共热制氯气的发生、饱和食盐水除 HCl、浓硫酸干燥、向上排空气收集与 NaOH 尾气吸收全流程，并对比换顺序或换试剂的典型故障。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .header-bg { fill: #0f172a; }
+      .header-title { font-family: "Noto Sans CJK SC", sans-serif; font-size: 20px; font-weight: 700; fill: #ffffff; }
+      .header-sub { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 12; }
+      .panel-head-l { fill: #fffbeb; stroke: #fde68a; stroke-width: 1; }
+      .panel-head-r { fill: #ecfdf5; stroke: #a7f3d0; stroke-width: 1; }
+      .h1 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 15.5px; font-weight: 700; }
+      .h2 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12.5px; font-weight: 700; }
+      .sub { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; fill: #475569; }
+      .tiny { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11px; }
+      .micro { font-family: "Noto Sans CJK SC", sans-serif; font-size: 10px; }
+      .white { fill: #ffffff; }
+    </style>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect class="bg" x="0" y="0" width="1200" height="636"/>
+
+  <!-- Top Header -->
+  <rect class="header-bg" x="0" y="0" width="1200" height="62"/>
+  <text class="header-title" x="24" y="29">氯及其化合物：价—类二维地图与实验室制氯装置因果链</text>
+  <text class="header-sub" x="24" y="49">用一张二维坐标收纳 -1 至 +7 价氯家族；制氯四联装置每一步由物理化学性质锁定，绝非死规矩</text>
+
+  <!-- ==================== LEFT PANEL: 2D VALENCE-CLASS MAP ==================== -->
+  <rect class="panel" x="20" y="76" width="572" height="540"/>
+  <rect class="panel-head-l" x="20" y="76" width="572" height="54" rx="12"/>
+  <rect fill="#fffbeb" x="21" y="116" width="570" height="14"/>
+  <line x1="20" y1="130" x2="592" y2="130" stroke="#fde68a" stroke-width="1"/>
+  <text class="h1" x="38" y="100" fill="#b45309">一、氯元素的「价—类二维坐标图」</text>
+  <text class="sub" x="38" y="120">横看类别（通性），纵看价态（氧化性 / 还原性），一图推演核心转化</text>
+
+  <!-- Grid Background -->
+  <rect x="76" y="150" width="494" height="356" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Horizontal dashed valence lines -->
+  <!-- y positions: +7 -> 182, +5 -> 244, +1 -> 318, 0 -> 394, -1 -> 470 -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4">
+    <line x1="76" y1="182" x2="570" y2="182"/>
+    <line x1="76" y1="244" x2="570" y2="244"/>
+    <line x1="76" y1="318" x2="570" y2="318"/>
+    <line x1="76" y1="394" x2="570" y2="394"/>
+    <line x1="76" y1="470" x2="570" y2="470"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="76" y1="506" x2="76" y2="148" stroke="#334155" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+  <line x1="76" y1="506" x2="572" y2="506" stroke="#334155" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+
+  <!-- Y-axis labels (Valence) -->
+  <text class="tiny" x="64" y="154" text-anchor="end" fill="#0f172a" font-weight="700">价态</text>
+  <text class="h2" x="66" y="186" text-anchor="end" fill="#64748b">+7</text>
+  <text class="h2" x="66" y="248" text-anchor="end" fill="#2563eb">+5</text>
+  <text class="h2" x="66" y="322" text-anchor="end" fill="#dc2626">+1</text>
+  <text class="h2" x="66" y="398" text-anchor="end" fill="#d97706">0</text>
+  <text class="h2" x="66" y="474" text-anchor="end" fill="#059669">-1</text>
+
+  <!-- X-axis column centers: 132 (氢化物/酸), 240 (单质), 358 (含氧酸), 492 (盐) -->
+  <text class="tiny" x="132" y="526" text-anchor="middle" fill="#334155" font-weight="700">氢化物/无氧酸</text>
+  <text class="tiny" x="240" y="526" text-anchor="middle" fill="#334155" font-weight="700">单质</text>
+  <text class="tiny" x="358" y="526" text-anchor="middle" fill="#334155" font-weight="700">含氧酸</text>
+  <text class="tiny" x="492" y="526" text-anchor="middle" fill="#334155" font-weight="700">盐类</text>
+
+  <!-- Conversion Arrows (all curves first) -->
+  <!-- HCl -> Cl2 (MnO2) -->
+  <path d="M 148 454 Q 170 414 204 398" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <!-- Cl2 -> HCl (+H2) -->
+  <path d="M 218 412 Q 200 444 174 462" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowSlate)"/>
+  <!-- Cl2 -> NaCl/FeCl3 (+金属) -->
+  <path d="M 274 404 Q 354 446 422 464" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowSlate)"/>
+  <!-- Cl2 -> HClO (+H2O 歧化) -->
+  <path d="M 262 376 Q 282 342 310 324" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <!-- HClO -> HCl (光照分解) -->
+  <path d="M 326 334 Q 290 426 174 472" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowBlue)"/>
+  <!-- Cl2 -> NaClO / Ca(ClO)2 (+碱 歧化) -->
+  <path d="M 274 388 Q 358 368 424 334" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <!-- NaClO + HCl -> Cl2 (归中安全警告红线) -->
+  <path d="M 436 300 Q 332 256 244 372" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRed)"/>
+  <!-- KClO3 -> Cl2 (+浓HCl 归中) routed cleanly left & above pink badge -->
+  <path d="M 444 238 Q 250 220 226 372" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,3" marker-end="url(#arrowBlue)"/>
+
+  <!-- Arrow Label Pills (drawn ABOVE curves so zero line cuts text) -->
+  <rect x="132" y="408" width="54" height="15" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="159" y="419" text-anchor="middle" fill="#047857" font-weight="700">MnO₂, △</text>
+
+  <rect x="196" y="442" width="28" height="14" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="210" y="453" text-anchor="middle" fill="#475569" font-weight="700">+H₂</text>
+
+  <rect x="318" y="438" width="76" height="15" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="356" y="449" text-anchor="middle" fill="#475569" font-weight="700">+Na / Fe / Cu</text>
+
+  <rect x="248" y="344" width="60" height="15" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="278" y="355" text-anchor="middle" fill="#b45309" font-weight="700">+H₂O 歧化</text>
+
+  <rect x="256" y="418" width="48" height="15" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="280" y="429" text-anchor="middle" fill="#1d4ed8">光照分解</text>
+
+  <rect x="336" y="362" width="84" height="15" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="378" y="373" text-anchor="middle" fill="#b45309" font-weight="700">+NaOH / 石灰乳</text>
+
+  <rect x="302" y="266" width="136" height="20" rx="5" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+  <text class="micro" x="370" y="280" text-anchor="middle" fill="#b91c1c" font-weight="700">84+洁厕灵 归中产 Cl₂</text>
+
+  <rect x="256" y="220" width="76" height="16" rx="3" fill="#f8fafc"/>
+  <text class="micro" x="294" y="232" text-anchor="middle" fill="#1d4ed8">+浓 HCl 归中</text>
+
+  <!-- Nodes -->
+  <!-- +7 HClO4 -->
+  <rect x="312" y="168" width="92" height="28" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+  <text class="tiny" x="358" y="186" text-anchor="middle" fill="#475569" font-weight="700">HClO₄（最高）</text>
+
+  <!-- +5 KClO3 -->
+  <rect x="444" y="230" width="96" height="28" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.3"/>
+  <text class="tiny" x="492" y="248" text-anchor="middle" fill="#1d4ed8" font-weight="700">KClO₃（强氧化）</text>
+
+  <!-- +1 HClO -->
+  <rect x="312" y="302" width="92" height="32" rx="6" fill="#fef2f2" stroke="#ef4444" stroke-width="1.4"/>
+  <text class="h2" x="358" y="317" text-anchor="middle" fill="#b91c1c">HClO</text>
+  <text class="micro" x="358" y="330" text-anchor="middle" fill="#991b1b">漂白/弱酸/易分</text>
+
+  <!-- +1 NaClO / Ca(ClO)2 -->
+  <rect x="424" y="300" width="136" height="36" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text class="h2" x="492" y="316" text-anchor="middle" fill="#991b1b">NaClO / Ca(ClO)₂</text>
+  <text class="micro" x="492" y="330" text-anchor="middle" fill="#b91c1c">84 消毒液 / 漂白粉</text>
+
+  <!-- 0 Cl2 (Central Highlight Hub) -->
+  <rect x="206" y="376" width="68" height="36" rx="10" fill="#d97706" stroke="#92400e" stroke-width="1.8"/>
+  <text class="h1 white" x="240" y="399" text-anchor="middle">Cl₂</text>
+
+  <!-- -1 HCl -->
+  <rect x="92" y="454" width="80" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+  <text class="h2" x="132" y="469" text-anchor="middle" fill="#15803d">HCl</text>
+  <text class="micro" x="132" y="482" text-anchor="middle" fill="#166534">强酸/还原性</text>
+
+  <!-- -1 NaCl / FeCl3 / AgCl -->
+  <rect x="424" y="454" width="136" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text class="tiny" x="492" y="468" text-anchor="middle" fill="#065f46" font-weight="700">NaCl · FeCl₃ · AgCl↓</text>
+  <text class="micro" x="492" y="481" text-anchor="middle" fill="#047857">氯化物（仅显还原性）</text>
+
+  <!-- Bottom Summary Bar inside Left Panel -->
+  <rect x="38" y="544" width="536" height="56" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text class="h2" x="306" y="566" text-anchor="middle" fill="#92400e">价—类二维核心规律：0 价 Cl₂ 既能抢电子（→ -1），也能自身歧化（→ -1 与 +1）</text>
+  <text class="tiny" x="306" y="587" text-anchor="middle" fill="#78350f">高价与低价相遇则「归中」向中间价态 0 靠拢（如 +1 与 -1 归中生成 Cl₂）</text>
+
+  <!-- ==================== RIGHT PANEL: LAB CL2 4-STATION CHAIN ==================== -->
+  <rect class="panel" x="612" y="76" width="568" height="540"/>
+  <rect class="panel-head-r" x="612" y="76" width="568" height="54" rx="12"/>
+  <rect fill="#ecfdf5" x="613" y="116" width="566" height="14"/>
+  <line x1="612" y1="130" x2="1180" y2="130" stroke="#a7f3d0" stroke-width="1"/>
+  <text class="h1" x="630" y="100" fill="#047857">二、实验室制取干燥纯净 Cl₂：四联装置因果链</text>
+  <text class="sub" x="630" y="120">MnO₂ + 4HCl（浓）───(△)───► MnCl₂ + Cl₂↑ + 2H₂O</text>
+
+  <!-- 2x2 Flow Cards with connecting arrows -->
+  <!-- Station 1 (Top-Left) -->
+  <rect x="630" y="146" width="246" height="136" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+  <rect x="630" y="146" width="246" height="26" rx="10" fill="#334155"/>
+  <rect fill="#334155" x="630" y="162" width="246" height="10"/>
+  <text class="h2 white" x="753" y="164" text-anchor="middle">① 发生装置（固 + 液，加热）</text>
+  <!-- Simple flask icon -->
+  <circle cx="668" cy="226" r="17" fill="#fef3c7" stroke="#475569" stroke-width="1.4"/>
+  <rect x="662" y="192" width="12" height="18" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+  <polygon points="662,184 674,184 670,192 666,192" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+  <path d="M 660 251 Q 668 243 676 251" fill="#f97316"/>
+  <text class="micro" x="668" y="268" text-anchor="middle" fill="#64748b">圆底烧瓶</text>
+  <text class="tiny" x="700" y="196" fill="#0f172a" font-weight="700">原料：MnO₂ + 浓盐酸（△）</text>
+  <text class="tiny" x="700" y="216" fill="#334155">分液漏斗控滴速，防漏气</text>
+  <text class="tiny" x="700" y="238" fill="#b45309" font-weight="700">粗气含两种杂质：</text>
+  <text class="tiny" x="700" y="256" fill="#b45309">挥发的 HCl + 水蒸气 H₂O(g)</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="878" y1="214" x2="912" y2="214" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Station 2 (Top-Right) -->
+  <rect x="916" y="146" width="246" height="136" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+  <rect x="916" y="146" width="246" height="26" rx="10" fill="#2563eb"/>
+  <rect fill="#2563eb" x="916" y="162" width="246" height="10"/>
+  <text class="h2 white" x="1039" y="164" text-anchor="middle">② 除 HCl 洗气（长进短出）</text>
+  <!-- Wash bottle icon -->
+  <rect x="932" y="196" width="32" height="56" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="933" y="224" width="30" height="27" fill="#bfdbfe"/>
+  <line x1="942" y1="186" x2="942" y2="244" stroke="#1e40af" stroke-width="1.5"/>
+  <line x1="954" y1="186" x2="954" y2="206" stroke="#1e40af" stroke-width="1.5"/>
+  <text class="micro" x="948" y="268" text-anchor="middle" fill="#1e40af">饱和食盐水</text>
+  <text class="tiny" x="976" y="196" fill="#1e3a8a" font-weight="700">试剂：饱和食盐水</text>
+  <text class="tiny" x="976" y="218" fill="#334155">• HCl 极易溶于水，被彻底拦下</text>
+  <text class="tiny" x="976" y="238" fill="#334155">• 大量 Cl⁻ 抑制 Cl₂ 溶于水</text>
+  <text class="tiny" x="976" y="258" fill="#1d4ed8">（显著减少 Cl₂ 损耗）</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="1039" y1="284" x2="1039" y2="314" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Station 3 (Bottom-Right) -->
+  <rect x="916" y="318" width="246" height="136" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <rect x="916" y="318" width="246" height="26" rx="10" fill="#d97706"/>
+  <rect fill="#d97706" x="916" y="334" width="246" height="10"/>
+  <text class="h2 white" x="1039" y="336" text-anchor="middle">③ 干燥洗气（长进短出）</text>
+  <!-- Wash bottle icon -->
+  <rect x="932" y="368" width="32" height="56" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <rect x="933" y="396" width="30" height="27" fill="#fde68a"/>
+  <line x1="942" y1="358" x2="942" y2="416" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="954" y1="358" x2="954" y2="378" stroke="#92400e" stroke-width="1.5"/>
+  <text class="micro" x="948" y="440" text-anchor="middle" fill="#92400e">浓硫酸</text>
+  <text class="tiny" x="976" y="368" fill="#92400e" font-weight="700">试剂：浓硫酸（酸性干燥剂）</text>
+  <text class="tiny" x="976" y="390" fill="#334155">• 吸走水蒸气，且不与 Cl₂ 反应</text>
+  <text class="tiny" x="976" y="410" fill="#334155">• 绝不可用碱石灰（会吸收 Cl₂）</text>
+  <text class="tiny" x="976" y="430" fill="#b45309">• 必须在除 HCl 之后再干燥</text>
+
+  <!-- Arrow 3 -> 4 (right-to-left) -->
+  <line x1="914" y1="386" x2="880" y2="386" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Station 4 (Bottom-Left) -->
+  <rect x="630" y="318" width="246" height="136" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <rect x="630" y="318" width="246" height="26" rx="10" fill="#059669"/>
+  <rect fill="#059669" x="630" y="334" width="246" height="10"/>
+  <text class="h2 white" x="753" y="336" text-anchor="middle">④ 收集 + 尾气吸收（防中毒）</text>
+  <!-- Collection jar + NaOH beaker -->
+  <rect x="642" y="370" width="28" height="52" rx="3" fill="#fef08a" stroke="#059669" stroke-width="1.4"/>
+  <line x1="652" y1="360" x2="652" y2="416" stroke="#047857" stroke-width="1.5"/>
+  <line x1="662" y1="360" x2="662" y2="378" stroke="#047857" stroke-width="1.5"/>
+  <text class="micro" x="656" y="440" text-anchor="middle" fill="#047857">向上排空气</text>
+  <text class="tiny" x="684" y="368" fill="#065f46" font-weight="700">收集：向上排空气（密度 &gt; 空气）</text>
+  <text class="tiny" x="684" y="390" fill="#334155">导管长进短出，黄绿气体下沉</text>
+  <text class="tiny" x="684" y="412" fill="#b91c1c" font-weight="700">尾气：必须用 NaOH 溶液吸收</text>
+  <text class="tiny" x="684" y="432" fill="#334155">Cl₂ + 2OH⁻ = Cl⁻ + ClO⁻ + H₂O</text>
+
+  <!-- Failure Diagnosis Box at Bottom of Right Panel -->
+  <rect x="630" y="468" width="532" height="132" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+  <text class="h2" x="646" y="490" fill="#991b1b">为什么每一步都换不得？三类经典“改条件翻车”对照</text>
+  <text class="tiny" x="646" y="514" fill="#334155">1. 把 ② 与 ③ 颠倒：先浓硫酸干燥再过饱和食盐水 → 气体重新混入水蒸气，干燥白做。</text>
+  <text class="tiny" x="646" y="537" fill="#334155">2. 尾气改用澄清石灰水：Ca(OH)₂ 微溶、浓度极稀 → 无法彻底吸收剧毒 Cl₂。</text>
+  <text class="tiny" x="646" y="560" fill="#334155">3. 用 8.7 g MnO₂（0.1 mol）配 0.4 mol 浓盐酸：随反应盐酸变稀即停 → 实得 Cl₂ &lt; 0.1 mol。</text>
+  <text class="tiny" x="646" y="584" fill="#b91c1c" font-weight="700">顺记 Cl⁻ 检验防坑：先加稀硝酸酸化（排除 CO₃²⁻ 干扰），再滴 AgNO₃ 得不溶白色沉淀。</text>
+</svg>
