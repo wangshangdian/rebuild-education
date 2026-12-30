@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="title desc">
+  <title id="title">导数显微镜全景图：割线逼近切线、导数符号表与切线放缩几何直观</title>
+  <desc id="desc">左侧上半部分展示 f(x)=x² 在 P(1,1) 处随着 Δx 缩小割线逐步转成切线；左侧下半部分展示 f(x)=⅓x³-x 与导数符号表上下精准对齐，并附 y=x³ 在 x=0 处驻点非极值警示小窗；右侧展示 y=eˣ ≥ x+1 与 y=ln x ≤ x-1 关于 y=x 对称的切线放缩几何图。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 12; }
+      .subcard { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.2; rx: 8; }
+      .h1 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+      .h2 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .txt { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; fill: #334155; }
+      .small { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11px; fill: #475569; }
+      .tiny { font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.2px; fill: #64748b; }
+      .blue { fill: #1d4ed8; }
+      .amber { fill: #b45309; }
+      .teal { fill: #0f766e; }
+      .green { fill: #15803d; }
+      .rose { fill: #be123c; }
+      .bold { font-weight: 700; }
+    </style>
+    <marker id="arrowAxis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <clipPath id="clipRightPlot">
+      <rect x="644" y="96" width="384" height="384"/>
+    </clipPath>
+    <clipPath id="clipLeftTop">
+      <rect x="54" y="102" width="274" height="190"/>
+    </clipPath>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="660"/>
+
+  <!-- ================= LEFT PANEL ================= -->
+  <rect class="panel" x="18" y="18" width="574" height="624"/>
+  <text class="h1" x="38" y="49">一、导数显微镜：割线逼近切线 与 导数符号表联动</text>
+
+  <!-- Subcard 1: Secant to Tangent -->
+  <rect class="subcard" x="36" y="64" width="538" height="240"/>
+  <text class="h2" x="50" y="88">1. 割线转成切线：f(x) = x² 在 P(1, 1) 处缩小 Δx</text>
+
+  <!-- Plot box 1 -->
+  <rect x="52" y="100" width="278" height="194" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Axes -->
+  <line x1="60" y1="267.7" x2="322" y2="267.7" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrowAxis)"/>
+  <line x1="91.0" y1="288" x2="91.0" y2="108" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrowAxis)"/>
+  <text class="tiny" x="319" y="280.7" text-anchor="end">x</text>
+  <text class="tiny" x="97.0" y="116">y</text>
+
+  <!-- Vertical guides at x=1 and x=2 -->
+  <line x1="191.0" y1="267.7" x2="191.0" y2="230.5" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="291.0" y1="267.7" x2="291.0" y2="118.9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="tiny" x="191.0" y="280.7" text-anchor="middle">1</text>
+  <text class="tiny" x="291.0" y="280.7" text-anchor="middle">2</text>
+
+  <g clip-path="url(#clipLeftTop)">
+    <!-- Secant 1: dx=1, y = 3x - 2 -->
+    <line x1="136.0" y1="291.9" x2="306.0" y2="102.1" stroke="#d97706" stroke-width="1.6" stroke-dasharray="5 3"/>
+    <!-- Secant 2: dx=0.5, y = 2.5x - 1.5 -->
+    <line x1="126.0" y1="290.9" x2="311.0" y2="118.9" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <!-- Tangent: y = 2x - 1 -->
+    <line x1="106.0" y1="293.7" x2="321.0" y2="133.8" stroke="#be123c" stroke-width="2.2"/>
+    <!-- Curve y = x^2 -->
+    <path d="M 56.0,263.1 L 59.8,264.1 L 63.7,264.9 L 67.5,265.6 L 71.3,266.2 L 75.1,266.7 L 79.0,267.1 L 82.8,267.4 L 86.6,267.6 L 90.5,267.7 L 94.3,267.6 L 98.1,267.5 L 101.9,267.2 L 105.8,266.9 L 109.6,266.4 L 113.4,265.8 L 117.2,265.1 L 121.1,264.3 L 124.9,263.4 L 128.7,262.4 L 132.6,261.3 L 136.4,260.0 L 140.2,258.7 L 144.0,257.2 L 147.9,255.6 L 151.7,254.0 L 155.5,252.2 L 159.4,250.3 L 163.2,248.3 L 167.0,246.2 L 170.8,244.0 L 174.7,241.6 L 178.5,239.2 L 182.3,236.7 L 186.2,234.0 L 190.0,231.2 L 193.8,228.4 L 197.6,225.4 L 201.5,222.3 L 205.3,219.1 L 209.1,215.8 L 213.0,212.4 L 216.8,208.8 L 220.6,205.2 L 224.4,201.4 L 228.3,197.6 L 232.1,193.6 L 235.9,189.6 L 239.8,185.4 L 243.6,181.1 L 247.4,176.7 L 251.2,172.2 L 255.1,167.6 L 258.9,162.8 L 262.7,158.0 L 266.5,153.0 L 270.4,148.0 L 274.2,142.8 L 278.0,137.6 L 281.9,132.2 L 285.7,126.7 L 289.5,121.1 L 293.3,115.4 L 297.2,109.6" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  </g>
+
+  <!-- Points -->
+  <circle cx="291.0" cy="118.9" r="3.8" fill="#d97706"/>
+  <circle cx="241.0" cy="184.0" r="3.8" fill="#0f766e"/>
+  <circle cx="191.0" cy="230.5" r="4.5" fill="#be123c"/>
+
+  <!-- Labels inside plot 1 (zero overlap) -->
+  <text class="tiny amber bold" x="284.0" y="120.9" text-anchor="end">Q₁(2,4) k=3</text>
+  <text class="tiny teal bold" x="232.0" y="179.0" text-anchor="end">Q₂ k=2.5</text>
+  <text class="tiny rose bold" x="201.0" y="245.5">P(1,1)</text>
+  <text class="tiny rose bold" x="319.0" y="187.7" text-anchor="end">切线 k = 2</text>
+  <text class="tiny blue bold" x="106.0" y="128">y = x²</text>
+
+  <!-- Right side numerical convergence card -->
+  <rect x="342" y="100" width="220" height="194" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="small bold" x="354" y="119">割线平均变化率数值逼近</text>
+  <text class="tiny" x="354" y="135">k = [(1+Δx)² - 1²] / Δx = 2 + Δx</text>
+  <line x1="354" y1="143" x2="550" y2="143" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="small amber bold" x="356" y="160">Δx = 1      →  k = 3.000 (Q₁)</text>
+  <text class="small teal bold" x="356" y="178">Δx = 0.5    →  k = 2.500 (Q₂)</text>
+  <text class="small" x="356" y="196">Δx = 0.1    →  k = 2.100</text>
+  <text class="small" x="356" y="214">Δx = 0.01   →  k = 2.010</text>
+  <text class="small" x="356" y="232">Δx = 0.001  →  k = 2.001</text>
+  <text class="small" x="356" y="250">Δx = -0.001 →  k = 1.999</text>
+  <rect x="352" y="259" width="200" height="27" rx="5" fill="#fff1f2" stroke="#fecdd3" stroke-width="1"/>
+  <text class="small rose bold" x="452" y="277" text-anchor="middle">Δx → 0  ⇒  切线斜率 f'(1) = 2</text>
+
+  <!-- Subcard 2: f(x) vs f'(x) sign table + y=x^3 warning -->
+  <rect class="subcard" x="36" y="318" width="538" height="310"/>
+  <text class="h2" x="50" y="342">2. 曲线与导数符号表上下对齐（f(x) = ⅓x³ - x，f'(x) = x² - 1）</text>
+
+  <!-- Main aligned plot & sign table container -->
+  <rect x="50" y="354" width="322" height="262" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Vertical alignment dashed lines at x=-1 and x=1 -->
+  <line x1="142.7" y1="364" x2="142.7" y2="606" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="277.3" y1="364" x2="277.3" y2="606" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- f(x) Axes -->
+  <line x1="60" y1="417.0" x2="362" y2="417.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrowAxis)"/>
+  <line x1="210.0" y1="472" x2="210.0" y2="360" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrowAxis)"/>
+  <text class="tiny" x="360" y="429.0" text-anchor="end">x</text>
+  <text class="tiny" x="215.0" y="368">y</text>
+
+  <!-- f(x) curve -->
+  <path d="M 72.1,457.7 L 75.5,449.9 L 79.0,442.5 L 82.4,435.7 L 85.9,429.3 L 89.3,423.4 L 92.8,418.0 L 96.2,413.1 L 99.7,408.6 L 103.1,404.5 L 106.6,400.8 L 110.0,397.6 L 113.5,394.7 L 116.9,392.2 L 120.4,390.0 L 123.8,388.2 L 127.3,386.8 L 130.7,385.6 L 134.2,384.8 L 137.6,384.3 L 141.0,384.0 L 144.5,384.0 L 147.9,384.2 L 151.4,384.7 L 154.8,385.5 L 158.3,386.4 L 161.7,387.5 L 165.2,388.9 L 168.6,390.4 L 172.1,392.0 L 175.5,393.8 L 179.0,395.8 L 182.4,397.8 L 185.9,400.0 L 189.3,402.2 L 192.8,404.6 L 196.2,407.0 L 199.7,409.4 L 203.1,411.9 L 206.6,414.5 L 210.0,417.0 L 213.4,419.5 L 216.9,422.1 L 220.3,424.6 L 223.8,427.0 L 227.2,429.4 L 230.7,431.8 L 234.1,434.0 L 237.6,436.2 L 241.0,438.2 L 244.5,440.2 L 247.9,442.0 L 251.4,443.6 L 254.8,445.1 L 258.3,446.5 L 261.7,447.6 L 265.2,448.5 L 268.6,449.3 L 272.1,449.8 L 275.5,450.0 L 279.0,450.0 L 282.4,449.7 L 285.9,449.2 L 289.3,448.4 L 292.7,447.2 L 296.2,445.8 L 299.6,444.0 L 303.1,441.8 L 306.5,439.3 L 310.0,436.4 L 313.4,433.2 L 316.9,429.5 L 320.3,425.4 L 323.8,420.9 L 327.2,416.0 L 330.7,410.6 L 334.1,404.7 L 337.6,398.3 L 341.0,391.5 L 344.5,384.1 L 347.9,376.3" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+
+  <!-- Horizontal tangents at extrema -->
+  <line x1="118.7" y1="384.0" x2="166.7" y2="384.0" stroke="#be123c" stroke-width="1.8"/>
+  <line x1="253.3" y1="450.0" x2="301.3" y2="450.0" stroke="#15803d" stroke-width="1.8"/>
+  <circle cx="142.7" cy="384.0" r="4.2" fill="#be123c"/>
+  <circle cx="277.3" cy="450.0" r="4.2" fill="#15803d"/>
+  <text class="tiny rose bold" x="142.7" y="375.0" text-anchor="middle">极大值点 x = -1</text>
+  <text class="tiny green bold" x="277.3" y="466.0" text-anchor="middle">极小值点 x = 1</text>
+
+  <!-- Aligned Sign Table below -->
+  <rect x="60" y="492" width="302" height="114" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="60" y1="528" x2="362" y2="528" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="60" y1="566" x2="362" y2="566" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="60" y="492" width="44" height="114" fill="#f1f5f9"/>
+  <line x1="104" y1="492" x2="104" y2="606" stroke="#cbd5e1" stroke-width="1"/>
+  <text class="small bold" x="82" y="514" text-anchor="middle">x</text>
+  <text class="small bold" x="82" y="551" text-anchor="middle">f'(x)</text>
+  <text class="small bold" x="82" y="590" text-anchor="middle">f(x)</text>
+
+  <!-- Column 1: (-∞, -1) -->
+  <text class="tiny" x="118" y="514" text-anchor="middle">&lt;-1</text>
+  <text class="h2 blue" x="118" y="552" text-anchor="middle">+</text>
+  <text class="small blue bold" x="118" y="590" text-anchor="middle">↗</text>
+
+  <!-- Pivot -1 at x=142.7 -->
+  <rect x="132" y="493" width="22" height="112" fill="#fff1f2" fill-opacity="0.75"/>
+  <text class="tiny rose bold" x="143" y="514" text-anchor="middle">-1</text>
+  <text class="small rose bold" x="143" y="552" text-anchor="middle">0</text>
+  <text class="tiny rose bold" x="143" y="590" text-anchor="middle">极大</text>
+
+  <!-- Column 2: (-1, 1) -->
+  <text class="tiny" x="210" y="514" text-anchor="middle">(-1, 1)</text>
+  <text class="h2 rose" x="210" y="552" text-anchor="middle">−</text>
+  <text class="small rose bold" x="210" y="590" text-anchor="middle">↘ 递减</text>
+
+  <!-- Pivot 1 at x=277.3 -->
+  <rect x="266" y="493" width="22" height="112" fill="#f0fdf4" fill-opacity="0.85"/>
+  <text class="tiny green bold" x="277" y="514" text-anchor="middle">1</text>
+  <text class="small green bold" x="277" y="552" text-anchor="middle">0</text>
+  <text class="tiny green bold" x="277" y="590" text-anchor="middle">极小</text>
+
+  <!-- Column 3: (1, +∞) -->
+  <text class="tiny" x="325" y="514" text-anchor="middle">(1, +∞)</text>
+  <text class="h2 blue" x="325" y="552" text-anchor="middle">+</text>
+  <text class="small blue bold" x="325" y="590" text-anchor="middle">↗ 递增</text>
+
+  <!-- Warning Inset: y = x^3 -->
+  <rect x="382" y="354" width="180" height="262" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.4"/>
+  <text class="small amber bold" x="472" y="376" text-anchor="middle">警示反例：驻点 ≠ 极值点</text>
+
+  <!-- Mini plot box -->
+  <rect x="392" y="386" width="160" height="114" rx="5" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <!-- Axes -->
+  <line x1="398" y1="444.0" x2="546" y2="444.0" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#arrowAxis)"/>
+  <line x1="469.0" y1="494" x2="469.0" y2="392" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#arrowAxis)"/>
+  <!-- Horizontal tangent at x=0 -->
+  <line x1="424.0" y1="444.0" x2="514.0" y2="444.0" stroke="#be123c" stroke-width="1.8" stroke-dasharray="4 2"/>
+  <!-- Curve y=x^3 -->
+  <path d="M 398.2,491.5 L 400.6,486.9 L 402.9,482.6 L 405.3,478.6 L 407.6,474.9 L 410.0,471.5 L 412.4,468.3 L 414.7,465.4 L 417.1,462.7 L 419.4,460.3 L 421.8,458.1 L 424.2,456.1 L 426.5,454.3 L 428.9,452.6 L 431.2,451.2 L 433.6,449.9 L 436.0,448.8 L 438.3,447.9 L 440.7,447.0 L 443.0,446.3 L 445.4,445.8 L 447.8,445.3 L 450.1,444.9 L 452.5,444.6 L 454.8,444.4 L 457.2,444.2 L 459.6,444.1 L 461.9,444.0 L 464.3,444.0 L 466.6,444.0 L 469.0,444.0 L 471.4,444.0 L 473.7,444.0 L 476.1,444.0 L 478.4,443.9 L 480.8,443.8 L 483.2,443.6 L 485.5,443.4 L 487.9,443.1 L 490.2,442.7 L 492.6,442.2 L 495.0,441.7 L 497.3,441.0 L 499.7,440.1 L 502.0,439.2 L 504.4,438.1 L 506.8,436.8 L 509.1,435.4 L 511.5,433.7 L 513.8,431.9 L 516.2,429.9 L 518.6,427.7 L 520.9,425.3 L 523.3,422.6 L 525.6,419.7 L 528.0,416.5 L 530.4,413.1 L 532.7,409.4 L 535.1,405.4 L 537.4,401.1 L 539.8,396.5" fill="none" stroke="#d97706" stroke-width="2.3"/>
+  <circle cx="469.0" cy="444.0" r="4" fill="#be123c"/>
+  <!-- Clean non-overlapping labels inside y=x^3 plot -->
+  <text class="tiny blue bold" x="424" y="476">f'&gt;0 (↗)</text>
+  <text class="tiny blue bold" x="498" y="410" text-anchor="middle">f'&gt;0 (↗)</text>
+  <text class="tiny rose bold" x="514" y="460" text-anchor="middle">f'(0)=0</text>
+
+  <!-- Warning text -->
+  <text class="small bold" x="394" y="522">y = x³，导数 y' = 3x²</text>
+  <text class="small" x="394" y="544">• x = 0 处切线水平 (f'=0)</text>
+  <text class="small" x="394" y="566">• 左侧 f' &gt; 0，右侧仍 f' &gt; 0</text>
+  <text class="small rose bold" x="394" y="588">• 符号未变 ⇒ 无极值</text>
+  <text class="tiny" x="394" y="606">找极值必列符号表查异号</text>
+
+  <!-- ================= RIGHT PANEL ================= -->
+  <rect class="panel" x="608" y="18" width="574" height="624"/>
+  <text class="h1" x="628" y="49">二、高考切线放缩：eˣ ≥ x + 1 与 ln x ≤ x - 1 几何直观</text>
+  <text class="small" x="628" y="70">两条高频不等式是互为反函数的曲线与切线关于 y = x 的对称镜像（1:1 等比例坐标系）</text>
+
+  <!-- Main right plot container -->
+  <rect x="628" y="84" width="534" height="408" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="644" y="96" width="384" height="384" fill="#fcfdff" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Subtle gridlines -->
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="704.0" y1="96" x2="704.0" y2="480"/>
+    <line x1="824.0" y1="96" x2="824.0" y2="480"/>
+    <line x1="884.0" y1="96" x2="884.0" y2="480"/>
+    <line x1="944.0" y1="96" x2="944.0" y2="480"/>
+    <line x1="1004.0" y1="96" x2="1004.0" y2="480"/>
+    <line x1="644" y1="420.0" x2="1028" y2="420.0"/>
+    <line x1="644" y1="300.0" x2="1028" y2="300.0"/>
+    <line x1="644" y1="240.0" x2="1028" y2="240.0"/>
+    <line x1="644" y1="180.0" x2="1028" y2="180.0"/>
+    <line x1="644" y1="120.0" x2="1028" y2="120.0"/>
+  </g>
+
+  <g clip-path="url(#clipRightPlot)">
+    <path d="M 657.0,349.9 L 659.6,349.5 L 662.2,349.0 L 664.8,348.5 L 667.4,348.0 L 670.0,347.5 L 672.6,346.9 L 675.2,346.3 L 677.8,345.7 L 680.4,345.1 L 683.0,344.4 L 685.6,343.7 L 688.2,343.0 L 690.8,342.3 L 693.5,341.5 L 696.1,340.7 L 698.7,339.8 L 701.3,338.9 L 703.9,338.0 L 706.5,337.0 L 709.1,336.0 L 711.7,334.9 L 714.3,333.8 L 716.9,332.6 L 719.5,331.4 L 722.1,330.2 L 724.7,328.8 L 727.3,327.5 L 729.9,326.0 L 732.5,324.5 L 735.1,322.9 L 737.7,321.3 L 740.3,319.6 L 742.9,317.8 L 745.5,315.9 L 748.1,314.0 L 750.7,311.9 L 753.3,309.8 L 755.9,307.6 L 758.5,305.2 L 761.1,302.8 L 763.7,300.3 L 766.3,297.6 L 768.9,294.9 L 771.5,292.0 L 774.1,289.0 L 776.7,285.8 L 779.3,282.5 L 781.9,279.1 L 784.5,275.5 L 787.1,271.8 L 789.7,267.8 L 792.4,263.8 L 795.0,259.5 L 797.6,255.0 L 800.2,250.4 L 802.8,245.5 L 805.4,240.5 L 808.0,235.2 L 810.6,229.6 L 813.2,223.8 L 815.8,217.8 L 818.4,211.5 L 821.0,204.9 L 823.6,198.0 L 826.2,190.9 L 828.8,183.4 L 831.4,175.5 L 834.0,167.3 L 836.6,158.8 L 839.2,149.9 L 841.8,140.6 L 844.4,130.8 L 847.0,120.7 L 849.6,110.1 L 852.2,99.0 L 852.2,211.8 L 849.6,214.4 L 847.0,217.0 L 844.4,219.6 L 841.8,222.2 L 839.2,224.8 L 836.6,227.4 L 834.0,230.0 L 831.4,232.6 L 828.8,235.2 L 826.2,237.8 L 823.6,240.4 L 821.0,243.0 L 818.4,245.6 L 815.8,248.2 L 813.2,250.8 L 810.6,253.4 L 808.0,256.0 L 805.4,258.6 L 802.8,261.2 L 800.2,263.8 L 797.6,266.4 L 795.0,269.0 L 792.4,271.6 L 789.7,274.3 L 787.1,276.9 L 784.5,279.5 L 781.9,282.1 L 779.3,284.7 L 776.7,287.3 L 774.1,289.9 L 771.5,292.5 L 768.9,295.1 L 766.3,297.7 L 763.7,300.3 L 761.1,302.9 L 758.5,305.5 L 755.9,308.1 L 753.3,310.7 L 750.7,313.3 L 748.1,315.9 L 745.5,318.5 L 742.9,321.1 L 740.3,323.7 L 737.7,326.3 L 735.1,328.9 L 732.5,331.5 L 729.9,334.1 L 727.3,336.7 L 724.7,339.3 L 722.1,341.9 L 719.5,344.5 L 716.9,347.1 L 714.3,349.7 L 711.7,352.3 L 709.1,354.9 L 706.5,357.5 L 703.9,360.1 L 701.3,362.7 L 698.7,365.3 L 696.1,367.9 L 693.5,370.5 L 690.8,373.2 L 688.2,375.8 L 685.6,378.4 L 683.0,381.0 L 680.4,383.6 L 677.8,386.2 L 675.2,388.8 L 672.6,391.4 L 670.0,394.0 L 667.4,396.6 L 664.8,399.2 L 662.2,401.8 L 659.6,404.4 L 657.0,407.0 Z" fill="#dbeafe" fill-opacity="0.65"/>
+    <path d="M 772.5,477.0 L 772.9,474.4 L 773.3,471.9 L 773.7,469.3 L 774.1,466.7 L 774.6,464.2 L 775.0,461.6 L 775.5,459.0 L 776.0,456.5 L 776.5,453.9 L 777.1,451.3 L 777.7,448.8 L 778.3,446.2 L 778.9,443.7 L 779.5,441.1 L 780.2,438.5 L 780.9,436.0 L 781.7,433.4 L 782.4,430.8 L 783.2,428.3 L 784.1,425.7 L 785.0,423.1 L 785.9,420.6 L 786.8,418.0 L 787.8,415.4 L 788.9,412.9 L 789.9,410.3 L 791.1,407.7 L 792.3,405.2 L 793.5,402.6 L 794.8,400.0 L 796.1,397.5 L 797.5,394.9 L 799.0,392.4 L 800.5,389.8 L 802.1,387.2 L 803.8,384.7 L 805.5,382.1 L 807.3,379.5 L 809.2,377.0 L 811.2,374.4 L 813.3,371.8 L 815.4,369.3 L 817.7,366.7 L 820.0,364.1 L 822.5,361.6 L 825.0,359.0 L 827.7,356.4 L 830.5,353.9 L 833.4,351.3 L 836.4,348.7 L 839.5,346.2 L 842.8,343.6 L 846.3,341.0 L 849.9,338.5 L 853.6,335.9 L 857.5,333.4 L 861.6,330.8 L 865.9,328.2 L 870.3,325.7 L 875.0,323.1 L 879.8,320.5 L 884.9,318.0 L 890.2,315.4 L 895.7,312.8 L 901.4,310.3 L 907.5,307.7 L 913.7,305.1 L 920.3,302.6 L 927.1,300.0 L 934.2,297.4 L 941.6,294.9 L 949.4,292.3 L 957.5,289.7 L 965.9,287.2 L 974.8,284.6 L 984.0,282.0 L 993.6,279.5 L 1003.6,276.9 L 1014.1,274.4 L 1014.1,169.9 L 1003.6,180.4 L 993.6,190.4 L 984.0,200.0 L 974.8,209.2 L 965.9,218.1 L 957.5,226.5 L 949.4,234.6 L 941.6,242.4 L 934.2,249.8 L 927.1,256.9 L 920.3,263.7 L 913.7,270.3 L 907.5,276.5 L 901.4,282.6 L 895.7,288.3 L 890.2,293.8 L 884.9,299.1 L 879.8,304.2 L 875.0,309.0 L 870.3,313.7 L 865.9,318.1 L 861.6,322.4 L 857.5,326.5 L 853.6,330.4 L 849.9,334.1 L 846.3,337.7 L 842.8,341.2 L 839.5,344.5 L 836.4,347.6 L 833.4,350.6 L 830.5,353.5 L 827.7,356.3 L 825.0,359.0 L 822.5,361.5 L 820.0,364.0 L 817.7,366.3 L 815.4,368.6 L 813.3,370.7 L 811.2,372.8 L 809.2,374.8 L 807.3,376.7 L 805.5,378.5 L 803.8,380.2 L 802.1,381.9 L 800.5,383.5 L 799.0,385.0 L 797.5,386.5 L 796.1,387.9 L 794.8,389.2 L 793.5,390.5 L 792.3,391.7 L 791.1,392.9 L 789.9,394.1 L 788.9,395.1 L 787.8,396.2 L 786.8,397.2 L 785.9,398.1 L 785.0,399.0 L 784.1,399.9 L 783.2,400.8 L 782.4,401.6 L 781.7,402.3 L 780.9,403.1 L 780.2,403.8 L 779.5,404.5 L 778.9,405.1 L 778.3,405.7 L 777.7,406.3 L 777.1,406.9 L 776.5,407.5 L 776.0,408.0 L 775.5,408.5 L 775.0,409.0 L 774.6,409.4 L 774.1,409.9 L 773.7,410.3 L 773.3,410.7 L 772.9,411.1 L 772.5,411.5 Z" fill="#dcfce7" fill-opacity="0.65"/>
+
+    <!-- Symmetry axis y = x -->
+    <line x1="644.0" y1="480.0" x2="1028.0" y2="96.0" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/>
+    <!-- Tangent 1: y = x + 1 -->
+    <line x1="644.0" y1="420.0" x2="968.0" y2="96.0" stroke="#2563eb" stroke-width="1.9" stroke-dasharray="6 3"/>
+    <!-- Tangent 2: y = x - 1 -->
+    <line x1="704.0" y1="480.0" x2="1028.0" y2="156.0" stroke="#15803d" stroke-width="1.9" stroke-dasharray="6 3"/>
+    <!-- Curve y = e^x -->
+    <path d="M 644.0,351.9 L 646.6,351.5 L 649.2,351.1 L 651.8,350.8 L 654.4,350.3 L 657.0,349.9 L 659.6,349.5 L 662.2,349.0 L 664.8,348.5 L 667.4,348.0 L 670.0,347.5 L 672.6,346.9 L 675.2,346.3 L 677.8,345.7 L 680.4,345.1 L 683.0,344.4 L 685.6,343.7 L 688.2,343.0 L 690.8,342.3 L 693.5,341.5 L 696.1,340.7 L 698.7,339.8 L 701.3,338.9 L 703.9,338.0 L 706.5,337.0 L 709.1,336.0 L 711.7,334.9 L 714.3,333.8 L 716.9,332.6 L 719.5,331.4 L 722.1,330.2 L 724.7,328.8 L 727.3,327.5 L 729.9,326.0 L 732.5,324.5 L 735.1,322.9 L 737.7,321.3 L 740.3,319.6 L 742.9,317.8 L 745.5,315.9 L 748.1,314.0 L 750.7,311.9 L 753.3,309.8 L 755.9,307.6 L 758.5,305.2 L 761.1,302.8 L 763.7,300.3 L 766.3,297.6 L 768.9,294.9 L 771.5,292.0 L 774.1,289.0 L 776.7,285.8 L 779.3,282.5 L 781.9,279.1 L 784.5,275.5 L 787.1,271.8 L 789.7,267.8 L 792.4,263.8 L 795.0,259.5 L 797.6,255.0 L 800.2,250.4 L 802.8,245.5 L 805.4,240.5 L 808.0,235.2 L 810.6,229.6 L 813.2,223.8 L 815.8,217.8 L 818.4,211.5 L 821.0,204.9 L 823.6,198.0 L 826.2,190.9 L 828.8,183.4 L 831.4,175.5 L 834.0,167.3 L 836.6,158.8 L 839.2,149.9 L 841.8,140.6 L 844.4,130.8 L 847.0,120.7 L 849.6,110.1 L 852.2,99.0" fill="none" stroke="#1d4ed8" stroke-width="2.7"/>
+    <!-- Curve y = ln x -->
+    <path d="M 772.5,477.0 L 772.9,474.4 L 773.3,471.9 L 773.7,469.3 L 774.1,466.7 L 774.6,464.2 L 775.0,461.6 L 775.5,459.0 L 776.0,456.5 L 776.5,453.9 L 777.1,451.3 L 777.7,448.8 L 778.3,446.2 L 778.9,443.7 L 779.5,441.1 L 780.2,438.5 L 780.9,436.0 L 781.7,433.4 L 782.4,430.8 L 783.2,428.3 L 784.1,425.7 L 785.0,423.1 L 785.9,420.6 L 786.8,418.0 L 787.8,415.4 L 788.9,412.9 L 789.9,410.3 L 791.1,407.7 L 792.3,405.2 L 793.5,402.6 L 794.8,400.0 L 796.1,397.5 L 797.5,394.9 L 799.0,392.4 L 800.5,389.8 L 802.1,387.2 L 803.8,384.7 L 805.5,382.1 L 807.3,379.5 L 809.2,377.0 L 811.2,374.4 L 813.3,371.8 L 815.4,369.3 L 817.7,366.7 L 820.0,364.1 L 822.5,361.6 L 825.0,359.0 L 827.7,356.4 L 830.5,353.9 L 833.4,351.3 L 836.4,348.7 L 839.5,346.2 L 842.8,343.6 L 846.3,341.0 L 849.9,338.5 L 853.6,335.9 L 857.5,333.4 L 861.6,330.8 L 865.9,328.2 L 870.3,325.7 L 875.0,323.1 L 879.8,320.5 L 884.9,318.0 L 890.2,315.4 L 895.7,312.8 L 901.4,310.3 L 907.5,307.7 L 913.7,305.1 L 920.3,302.6 L 927.1,300.0 L 934.2,297.4 L 941.6,294.9 L 949.4,292.3 L 957.5,289.7 L 965.9,287.2 L 974.8,284.6 L 984.0,282.0 L 993.6,279.5 L 1003.6,276.9 L 1014.1,274.4 L 1025.0,271.8" fill="none" stroke="#15803d" stroke-width="2.7"/>
+  </g>
+
+  <!-- Coordinate axes -->
+  <line x1="644" y1="360.0" x2="1024" y2="360.0" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowAxis)"/>
+  <line x1="764.0" y1="480" x2="764.0" y2="100" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowAxis)"/>
+  <text class="small" x="1022" y="376.0" text-anchor="end">x</text>
+  <text class="small" x="754.0" y="110" text-anchor="end">y</text>
+
+  <!-- Axis ticks -->
+  <text class="tiny" x="757.0" y="373.0" text-anchor="end">O</text>
+  <text class="tiny" x="824.0" y="374.0" text-anchor="middle">1</text>
+  <text class="tiny" x="884.0" y="374.0" text-anchor="middle">2</text>
+  <text class="tiny" x="944.0" y="374.0" text-anchor="middle">3</text>
+  <text class="tiny" x="704.0" y="374.0" text-anchor="middle">-1</text>
+  <text class="tiny" x="757.0" y="304.0" text-anchor="end">1</text>
+  <text class="tiny" x="757.0" y="244.0" text-anchor="end">2</text>
+  <text class="tiny" x="757.0" y="184.0" text-anchor="end">3</text>
+  <text class="tiny" x="757.0" y="424.0" text-anchor="end">-1</text>
+
+  <!-- Reflection connector between (0,1) and (1,0) -->
+  <line x1="764.0" y1="300.0" x2="824.0" y2="360.0" stroke="#be123c" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Tangency points A(0,1) and B(1,0) -->
+  <circle cx="764.0" cy="300.0" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="824.0" cy="360.0" r="5" fill="#15803d" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Clean non-overlapping plot annotations -->
+  <rect x="652" y="256" width="84" height="32" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#bfdbfe" stroke-width="1"/>
+  <text class="tiny blue bold" x="694" y="270" text-anchor="middle">切点 A(0, 1)</text>
+  <text class="tiny blue" x="694" y="283" text-anchor="middle">唯一取等点</text>
+
+  <rect x="832" y="388" width="84" height="32" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#bbf7d0" stroke-width="1"/>
+  <text class="tiny green bold" x="874" y="402" text-anchor="middle">切点 B(1, 0)</text>
+  <text class="tiny green" x="874" y="415" text-anchor="middle">唯一取等点</text>
+
+  <!-- Curve & line labels placed cleanly in clear air -->
+  <text class="small blue bold" x="802" y="130">y = eˣ</text>
+  <text class="tiny blue bold" x="874" y="114">y = x + 1</text>
+  <text class="tiny" x="966" y="176" fill="#64748b">y = x</text>
+  <text class="tiny green bold" x="966" y="254">y = x - 1</text>
+  <text class="small green bold" x="954" y="316">y = ln x</text>
+
+  <!-- Right Sidebar Legend inside Plot Container -->
+  <rect x="1036" y="96" width="118" height="384" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="small bold" x="1095" y="118" text-anchor="middle">图例与读图法</text>
+  <line x1="1046" y1="126" x2="1144" y2="126" stroke="#e2e8f0" stroke-width="1"/>
+
+  <line x1="1046" y1="146" x2="1070" y2="146" stroke="#1d4ed8" stroke-width="2.7"/>
+  <text class="tiny blue bold" x="1076" y="150">y = eˣ</text>
+
+  <line x1="1046" y1="170" x2="1070" y2="170" stroke="#2563eb" stroke-width="1.9" stroke-dasharray="5 3"/>
+  <text class="tiny blue" x="1076" y="174">切线 x + 1</text>
+
+  <rect x="1046" y="188" width="24" height="12" rx="2" fill="#dbeafe"/>
+  <text class="tiny" x="1076" y="198">eˣ &gt; x + 1</text>
+
+  <line x1="1046" y1="224" x2="1070" y2="224" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text class="tiny" x="1076" y="228">对称轴 y=x</text>
+
+  <line x1="1046" y1="254" x2="1070" y2="254" stroke="#15803d" stroke-width="1.9" stroke-dasharray="5 3"/>
+  <text class="tiny green" x="1076" y="258">切线 x - 1</text>
+
+  <line x1="1046" y1="278" x2="1070" y2="278" stroke="#15803d" stroke-width="2.7"/>
+  <text class="tiny green bold" x="1076" y="282">y = ln x</text>
+
+  <rect x="1046" y="296" width="24" height="12" rx="2" fill="#dcfce7"/>
+  <text class="tiny" x="1076" y="306">ln x &lt; x - 1</text>
+
+  <line x1="1046" y1="328" x2="1144" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="tiny rose bold" x="1046" y="350">为什么总成立？</text>
+  <text class="tiny" x="1046" y="370">• eˣ 斜率单调递增</text>
+  <text class="tiny" x="1046" y="388">  稳托在切线上方</text>
+  <text class="tiny" x="1046" y="410">• ln x 斜率单调递减</text>
+  <text class="tiny" x="1046" y="428">  稳压在切线下方</text>
+  <text class="tiny" x="1046" y="450">• 两切线均平行于</text>
+  <text class="tiny" x="1046" y="468">  y = x（斜率 1）</text>
+
+  <!-- Bottom Dual Formula Cards -->
+  <rect x="628" y="504" width="260" height="124" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <text class="h2 blue" x="642" y="528">指数切线母式（B 级核心）</text>
+  <text class="small bold" x="642" y="551">eˣ ≥ x + 1（∀x ∈ R，x = 0 取等）</text>
+  <text class="small" x="642" y="573">• 令 x → x - 1 得：eˣ ≥ e·x（x = 1 取等）</text>
+  <text class="small" x="642" y="594">• 令 x → -x 得：e⁻ˣ ≥ 1 - x</text>
+  <text class="tiny blue" x="642" y="616">大题必写：设 φ(x)=eˣ-x-1 求导证单调</text>
+
+  <rect x="902" y="504" width="260" height="124" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.3"/>
+  <text class="h2 green" x="916" y="528">对数切线母式（B 级核心）</text>
+  <text class="small bold" x="916" y="551">ln x ≤ x - 1（∀x &gt; 0，x = 1 取等）</text>
+  <text class="small" x="916" y="573">• 令 x → x/e 得：ln x ≤ x/e（x = e 取等）</text>
+  <text class="small" x="916" y="594">• 令 x → 1/x 得：ln x ≥ 1 - 1/x（x = 1 取等）</text>
+  <text class="tiny green" x="916" y="616">大题必写：设 ψ(x)=ln x-x+1 求导证单调</text>
+</svg>
