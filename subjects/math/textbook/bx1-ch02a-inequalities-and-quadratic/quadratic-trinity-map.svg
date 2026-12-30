@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">二次函数、方程、不等式三位一体与物理追及判别式对照图</title>
+  <desc id="desc">左侧展示开口向上的二次函数在判别式大于零、等于零、小于零三种情形下的抛物线位置及对应的方程根与不等式解集；右侧展示双车道追及相对间距抛物线 y(t)=t²-4t+d 在 d=6、4、3 米时如何与判别式三种状态一一对应，并标出刹车停止边界 t=5 s。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 12; }
+      .subcard { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.2; rx: 8; }
+      .h1 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .h2 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .txt { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12.5px; fill: #334155; }
+      .small { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; fill: #475569; }
+      .tiny { font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; fill: #64748b; }
+      .blue { fill: #1d4ed8; }
+      .amber { fill: #b45309; }
+      .green { fill: #15803d; }
+      .rose { fill: #be123c; }
+    </style>
+    <marker id="arrowAxis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1120" height="520"/>
+
+  <!-- ================= LEFT PANEL: THREE QUADRATICS TRINITY ================= -->
+  <rect class="panel" x="20" y="20" width="530" height="480"/>
+  <text class="h1" x="42" y="53">一、三个二次“三位一体”（以开口向上 a &gt; 0 为例）</text>
+  <text class="small" x="42" y="74">看抛物线 y = ax² + bx + c 与 x 轴的相对位置，同时读出方程的根与不等式解集</text>
+
+  <!-- Row 1: Delta > 0 -->
+  <rect class="subcard" x="40" y="92" width="490" height="122"/>
+  <rect x="54" y="102" width="170" height="102" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <path d="M 106 168 Q 139 208 172 168 Z" fill="#ffe4e6"/>
+  <line x1="62" y1="168" x2="216" y2="168" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrowAxis)"/>
+  <text class="tiny" x="213" y="182">x</text>
+  <path d="M 78 110 Q 139 266 200 110" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <circle cx="106" cy="168" r="4" fill="#2563eb"/>
+  <circle cx="172" cy="168" r="4" fill="#2563eb"/>
+  <text class="tiny blue" x="96" y="184" font-weight="700">x₁</text>
+  <text class="tiny blue" x="174" y="184" font-weight="700">x₂</text>
+  <text class="tiny blue" x="70" y="158" font-weight="700">y&gt;0</text>
+  <text class="tiny blue" x="184" y="158" font-weight="700">y&gt;0</text>
+  <text class="tiny rose" x="139" y="182" text-anchor="middle" font-weight="700">y&lt;0</text>
+
+  <text class="h2 blue" x="240" y="118">1. Δ &gt; 0：抛物线穿过 x 轴（两个不等零点）</text>
+  <text class="txt" x="240" y="143">• ax² + bx + c = 0  →  两实根 {x₁, x₂}</text>
+  <text class="txt" x="240" y="167">• ax² + bx + c &gt; 0  →  (-∞, x₁) ∪ (x₂, +∞)（轴上方）</text>
+  <text class="txt" x="240" y="191">• ax² + bx + c &lt; 0  →  (x₁, x₂)（轴下方）</text>
+
+  <!-- Row 2: Delta = 0 -->
+  <rect class="subcard" x="40" y="226" width="490" height="122"/>
+  <rect x="54" y="236" width="170" height="102" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="62" y1="308" x2="216" y2="308" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrowAxis)"/>
+  <text class="tiny" x="213" y="322">x</text>
+  <path d="M 80 246 Q 139 370 198 246" fill="none" stroke="#d97706" stroke-width="2.4"/>
+  <circle cx="139" cy="308" r="4.5" fill="#d97706"/>
+  <text class="tiny amber" x="139" y="325" text-anchor="middle" font-weight="700">x₀ = -b/(2a)</text>
+  <text class="tiny amber" x="72" y="295" font-weight="700">y&gt;0</text>
+  <text class="tiny amber" x="184" y="295" font-weight="700">y&gt;0</text>
+
+  <text class="h2 amber" x="240" y="252">2. Δ = 0：顶点恰好擦到 x 轴（一个零点）</text>
+  <text class="txt" x="240" y="277">• ax² + bx + c = 0  →  单实根 {x₀}</text>
+  <text class="txt" x="240" y="301">• ax² + bx + c &gt; 0  →  {x | x ≠ x₀}（挖掉切点）</text>
+  <text class="txt" x="240" y="325">• ax² + bx + c &lt; 0  →  ∅（无部分落到轴下）</text>
+
+  <!-- Row 3: Delta < 0 -->
+  <rect class="subcard" x="40" y="360" width="490" height="122"/>
+  <rect x="54" y="370" width="170" height="102" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="62" y1="452" x2="216" y2="452" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrowAxis)"/>
+  <text class="tiny" x="213" y="465">x</text>
+  <path d="M 82 380 Q 139 480 196 380" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+  <text class="tiny green" x="139" y="418" text-anchor="middle" font-weight="700">全程 y &gt; 0</text>
+
+  <text class="h2 green" x="240" y="386">3. Δ &lt; 0：整条抛物线悬在 x 轴上方（无零点）</text>
+  <text class="txt" x="240" y="411">• ax² + bx + c = 0  →  无实根（∅）</text>
+  <text class="txt" x="240" y="435">• ax² + bx + c &gt; 0  →  全体实数 R（恒成立）</text>
+  <text class="txt" x="240" y="459">• ax² + bx + c &lt; 0  →  ∅</text>
+
+  <!-- ================= RIGHT PANEL: PHYSICS CHASING PARABOLA ================= -->
+  <rect class="panel" x="570" y="20" width="530" height="480"/>
+  <text class="h1" x="592" y="53">二、跨科同屏：刹车追及的相对间距抛物线</text>
+  <text class="small" x="592" y="74">两车间距 y(t) = x<tspan dy="3" font-size="9">A</tspan><tspan dy="-3">(t) - x</tspan><tspan dy="3" font-size="9">B</tspan><tspan dy="-3">(t) = t² - 4t + d（模型有效边界：0 ≤ t ≤ 5 s）</tspan></text>
+
+  <!-- Plot container -->
+  <rect x="592" y="92" width="486" height="266" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+
+  <!-- Invalid region t > 5 s shaded gray -->
+  <rect x="972.0" y="93" width="105.0" height="264" rx="4" fill="#f1f5f9"/>
+  <line x1="972.0" y1="93" x2="972.0" y2="357" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text class="tiny" x="1024.0" y="140" text-anchor="middle" font-weight="700">t &gt; 5 s</text>
+  <text class="tiny" x="1024.0" y="156" text-anchor="middle">车已刹停</text>
+  <text class="tiny" x="1024.0" y="172" text-anchor="middle">公式失效区</text>
+  <text class="tiny" x="1024.0" y="188" text-anchor="middle">（定义域边界）</text>
+
+  <!-- Horizontal light gridlines -->
+  <line x1="632.0" y1="258.0" x2="972.0" y2="258.0" stroke="#f1f5f9" stroke-width="1"/>
+  <line x1="632.0" y1="214.0" x2="972.0" y2="214.0" stroke="#f1f5f9" stroke-width="1"/>
+  <line x1="632.0" y1="170.0" x2="972.0" y2="170.0" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- Shaded y < 0 belly for d = 3 -->
+  <path d="M 700.0 302.0 Q 768.0 346.0 836.0 302.0 L 700.0 302.0 Z" fill="#ffe4e6" fill-opacity="0.75"/>
+
+  <!-- Axes -->
+  <line x1="612" y1="302.0" x2="1064" y2="302.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowAxis)"/>
+  <line x1="632.0" y1="344" x2="632.0" y2="106" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowAxis)"/>
+  <text class="small" x="1062" y="320.0" text-anchor="end">t / s</text>
+  <text class="small" x="640.0" y="114">间距 y / m</text>
+
+  <!-- Y ticks -->
+  <text class="tiny" x="624.0" y="174.0" text-anchor="end">6</text>
+  <text class="tiny" x="624.0" y="218.0" text-anchor="end">4</text>
+  <text class="tiny" x="624.0" y="262.0" text-anchor="end">2</text>
+  <text class="tiny" x="624.0" y="306.0" text-anchor="end">0</text>
+  <text class="tiny" x="624.0" y="328.0" text-anchor="end">-1</text>
+
+  <!-- T ticks -->
+  <line x1="700.0" y1="298.0" x2="700.0" y2="306.0" stroke="#64748b" stroke-width="1.3"/>
+  <text class="tiny" x="700.0" y="319.0" text-anchor="middle">1</text>
+  <line x1="768.0" y1="298.0" x2="768.0" y2="306.0" stroke="#64748b" stroke-width="1.3"/>
+  <text class="tiny" x="768.0" y="319.0" text-anchor="middle">2</text>
+  <line x1="836.0" y1="298.0" x2="836.0" y2="306.0" stroke="#64748b" stroke-width="1.3"/>
+  <text class="tiny" x="836.0" y="319.0" text-anchor="middle">3</text>
+  <line x1="904.0" y1="298.0" x2="904.0" y2="306.0" stroke="#64748b" stroke-width="1.3"/>
+  <text class="tiny" x="904.0" y="319.0" text-anchor="middle">4</text>
+  <line x1="972.0" y1="298.0" x2="972.0" y2="306.0" stroke="#64748b" stroke-width="1.3"/>
+  <rect x="965.0" y="308.0" width="14" height="14" rx="2" fill="#ffffff"/>
+  <text class="tiny" x="972.0" y="319.0" text-anchor="middle" font-weight="700">5</text>
+
+  <!-- Exact mathematically computed parabolas -->
+  <path d="M 632.0 170.0 Q 783.3 365.8 934.6 126.0" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  <path d="M 632.0 214.0 Q 796.2 426.5 960.3 126.0" fill="none" stroke="#d97706" stroke-width="2.5"/>
+  <path d="M 632.0 236.0 Q 802.0 456.0 972.0 126.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M 972.0 126.0 Q 976.1 118.1 980.2 109.8" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+  <!-- Key vertex / root dots -->
+  <circle cx="768.0" cy="258.0" r="4.5" fill="#16a34a"/>
+  <circle cx="768.0" cy="302.0" r="4.5" fill="#d97706"/>
+  <circle cx="700.0" cy="302.0" r="4.5" fill="#2563eb"/>
+  <circle cx="836.0" cy="302.0" r="4.5" fill="#2563eb"/>
+
+  <!-- Zero-collision in-plot labels placed in open white regions -->
+  <!-- Green label inside wide top bowl -->
+  <text class="small green" x="768.0" y="183.2" text-anchor="middle" font-weight="700">d = 6 m（Δ &lt; 0）</text>
+  <text class="tiny green" x="768.0" y="203.0" text-anchor="middle">最低点 (2, 2)：最近 2 m</text>
+  <line x1="768.0" y1="210.7" x2="768.0" y2="250.3" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+  <!-- Amber label in open corridor between green & amber curves -->
+  <text class="small amber" x="768.0" y="283.3" text-anchor="middle" font-weight="700">d = 4 m（Δ = 0）</text>
+
+  <!-- Blue label in open lower-right triangle between blue curve and t=5 boundary -->
+  <text class="small blue" x="965.2" y="275.6" text-anchor="end" font-weight="700">d = 3 m</text>
+  <text class="tiny blue" x="965.2" y="291.0" text-anchor="end" font-weight="700">（Δ &gt; 0）</text>
+
+  <!-- Rose negative region caption -->
+  <text class="tiny rose" x="768.0" y="342.0" text-anchor="middle" font-weight="700">y &lt; 0：B 车超前（1 &lt; t &lt; 3）</text>
+
+  <!-- Bottom takeaway card -->
+  <rect class="subcard" x="592" y="370" width="486" height="112"/>
+  <text class="txt" x="608" y="395"><tspan font-weight="700" fill="#15803d">• d = 6 m（Δ = -8 &lt; 0）：</tspan>抛物线恒在轴上 → 永远追不上，t = 2 s 间距最小 2 m</text>
+  <text class="txt" x="608" y="421"><tspan font-weight="700" fill="#b45309">• d = 4 m（Δ = 0）：</tspan>顶点相切于 t = 2 s → 恰好擦肩（同速瞬间间距归零）</text>
+  <text class="txt" x="608" y="447"><tspan font-weight="700" fill="#1d4ed8">• d = 3 m（Δ = 4 &gt; 0）：</tspan>穿轴于 t = 1 s 与 3 s → 相邻车道两次相遇（同车道撞车）</text>
+  <text class="small" x="608" y="471" fill="#475569">模型边界提示：t &gt; 5 s 时 B 车已静止，再套抛物线会算出“倒车”——下一章用定义域截断。</text>
+</svg>

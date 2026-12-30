@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">运动的描述核心概念图解：路程与位移对照及频闪-x-t-v-t三联对齐图</title>
+  <desc id="desc">左栏对照展示二维直角路径中的路程与位移（含53度方向角）及一维坐标系正负号仅表方向不表大小的约定；右栏通过共用时间轴将一维频闪连拍、x-t图像与v-t图像三联对齐，直观呈现加速度减小但速度仍在增大、正向匀减速到零以及掉头后反向匀加速三个阶段。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 12; }
+      .subbox { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 10; }
+      .h1 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+      .h2 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .txt { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; fill: #334155; }
+      .small { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11px; fill: #475569; }
+      .tiny { font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; fill: #475569; }
+      .math { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+    </style>
+    <marker id="arrowAxis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1120" height="560"/>
+
+  <!-- ================= LEFT PANEL: Distance vs Displacement ================= -->
+  <rect class="panel" x="20" y="20" width="525" height="520"/>
+  <text class="h1" x="42" y="52">一、路程 vs 位移：轨迹长度与位置净变化</text>
+  <text class="small" x="42" y="73">导航关心沿途走了多远（路程）；物理要定位你在哪（带方向的位移）</text>
+
+  <!-- Sub-block A: 2D Right-angle path -->
+  <rect class="subbox" x="42" y="88" width="481" height="224"/>
+  <text class="h2" x="58" y="112" fill="#0f172a">二维路径示例：家 → 书店 → 图书馆</text>
+
+  <!-- Right-angle marker at B(205, 272) -->
+  <path d="M 193 272 L 193 260 L 205 260" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Angle arc 53 deg at A(100, 272), radius 34 -->
+  <path d="M 134 272 A 34 34 0 0 0 120.4 244.8" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text class="tiny" x="137" y="261" fill="#1d4ed8" font-weight="700">53°</text>
+
+  <!-- Path A -> B -> C (Distance: dashed amber) -->
+  <line x1="100" y1="272" x2="201" y2="272" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6 4" marker-end="url(#arrowAmber)"/>
+  <line x1="205" y1="272" x2="205" y2="136" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6 4" marker-end="url(#arrowAmber)"/>
+
+  <!-- Displacement A -> C (solid blue vector) -->
+  <line x1="100" y1="272" x2="201" y2="136" stroke="#2563eb" stroke-width="3.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Points A, B, C -->
+  <circle cx="100" cy="272" r="5" fill="#0f172a"/>
+  <circle cx="205" cy="272" r="4.5" fill="#d97706"/>
+  <circle cx="205" cy="132" r="5" fill="#2563eb"/>
+
+  <!-- Labels around triangle -->
+  <text class="small" x="58" y="276" fill="#0f172a" font-weight="700">A 家</text>
+  <text class="small" x="215" y="276" fill="#b45309" font-weight="700">B 书店</text>
+  <text class="small" x="148" y="124" fill="#1d4ed8" font-weight="700">C 图书馆</text>
+  <text class="small" x="122" y="294" fill="#b45309">向东 300 m</text>
+  <text class="small" x="214" y="208" fill="#b45309">向北 400 m</text>
+  <text class="small" x="62" y="188" fill="#1d4ed8" font-weight="700">直线位移</text>
+  <text class="small" x="72" y="205" fill="#1d4ed8" font-weight="700">500 m</text>
+
+  <!-- Right-side cards in Sub-block A -->
+  <rect x="296" y="114" width="212" height="84" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text class="h2" x="310" y="138" fill="#b45309">路程 s = 700 m</text>
+  <text class="small" x="310" y="160" fill="#78350f">• 标量：只有大小，无方向</text>
+  <text class="small" x="310" y="180" fill="#78350f">• 实际走过的全部轨迹长度</text>
+
+  <rect x="296" y="210" width="212" height="84" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text class="h2" x="310" y="234" fill="#1d4ed8">位移 Δr = 500 m</text>
+  <text class="small" x="310" y="256" fill="#1e3a8a">• 矢量：东偏北约 53°（A→C）</text>
+  <text class="small" x="310" y="276" fill="#1e3a8a">• 只看初末位置，不问绕路</text>
+
+  <!-- Sub-block B: 1D Coordinate Axis & Sign Trap -->
+  <rect class="subbox" x="42" y="326" width="481" height="198"/>
+  <text class="h2" x="58" y="352" fill="#0f172a">一维坐标轴：正负号只表示方向，不代表大小</text>
+
+  <!-- Axis line: origin at x=276, scale 30 px per 1 m -->
+  <line x1="72" y1="432" x2="494" y2="432" stroke="#475569" stroke-width="2" marker-end="url(#arrowAxis)"/>
+  <text class="math" x="476" y="454" fill="#334155">x / m</text>
+
+  <!-- Ticks -->
+  <line x1="126" y1="426" x2="126" y2="438" stroke="#64748b" stroke-width="1.6"/>
+  <text class="small" x="116" y="453">−5</text>
+
+  <line x1="186" y1="428" x2="186" y2="436" stroke="#94a3b8" stroke-width="1.2"/>
+  <text class="small" x="176" y="453">−3</text>
+
+  <line x1="276" y1="425" x2="276" y2="439" stroke="#0f172a" stroke-width="2"/>
+  <text class="small" x="272" y="453" fill="#0f172a" font-weight="700">0</text>
+
+  <line x1="366" y1="426" x2="366" y2="438" stroke="#64748b" stroke-width="1.6"/>
+  <text class="small" x="357" y="453">+3</text>
+
+  <line x1="426" y1="428" x2="426" y2="436" stroke="#94a3b8" stroke-width="1.2"/>
+  <text class="small" x="417" y="453">+5</text>
+
+  <!-- Displacement arrows -->
+  <line x1="276" y1="402" x2="362" y2="402" stroke="#2563eb" stroke-width="3.2" marker-end="url(#arrowBlue)"/>
+  <text class="small" x="284" y="386" fill="#1d4ed8" font-weight="700">Δx₁ = +3 m（向右 3 m）</text>
+
+  <line x1="276" y1="402" x2="130" y2="402" stroke="#dc2626" stroke-width="3.2" marker-end="url(#arrowRed)"/>
+  <text class="small" x="122" y="386" fill="#b91c1c" font-weight="700">Δx₂ = −5 m（向左 5 m）</text>
+
+  <line x1="276" y1="396" x2="276" y2="425" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- Warning callout bar -->
+  <rect x="58" y="470" width="449" height="38" rx="7" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+  <text class="small" x="282" y="493" text-anchor="middle" fill="#991b1b" font-weight="700">结论：|−5 m| &gt; |+3 m| → Δx₂ 位移更大，不可按“正数大于负数”比较矢量</text>
+
+
+  <!-- ================= RIGHT PANEL: 3-Tier Aligned Strobe + x-t + v-t ================= -->
+  <rect class="panel" x="575" y="20" width="525" height="520"/>
+  <text class="h1" x="597" y="52">二、三联对齐：频闪连拍 → x-t 图像 → v-t 图像</text>
+  <text class="small" x="597" y="73">同一辆车的三阶段运动：上图切线斜率 = 下图纵坐标，击碎“a 减小 = 减速”错觉</text>
+
+  <!-- Tier 1: 1D Strobe Track -->
+  <rect class="subbox" x="597" y="88" width="481" height="78"/>
+  <text class="small" x="610" y="106" fill="#0f172a" font-weight="700">① 顶部频闪连拍（每隔 1 s 拍一次位置）：疏密即快慢，t₂ 处掉头</text>
+
+  <!-- Horizontal track -->
+  <line x1="628" y1="130" x2="1054" y2="130" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowAxis)"/>
+  <text class="tiny" x="1056" y="134" fill="#475569">x</text>
+
+  <!-- Strobe dots along x: t=0(640), 1(673), 2(761), 3(884), 4(986), 5(1020) -->
+  <circle cx="640" cy="130" r="4.5" fill="#16a34a"/>
+  <circle cx="673" cy="130" r="4.5" fill="#16a34a"/>
+  <circle cx="761" cy="130" r="4.5" fill="#16a34a"/>
+  <circle cx="884" cy="130" r="5" fill="#16a34a" stroke="#0f172a" stroke-width="1.2"/>
+  <circle cx="986" cy="130" r="4.5" fill="#dc2626"/>
+  <circle cx="1020" cy="130" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>
+
+  <!-- Labels above track -->
+  <text class="tiny" x="636" y="121" fill="#15803d">0</text>
+  <text class="tiny" x="668" y="121" fill="#15803d">1s</text>
+  <text class="tiny" x="755" y="121" fill="#15803d">2s</text>
+  <text class="tiny" x="875" y="121" fill="#15803d" font-weight="700">t₁</text>
+  <text class="tiny" x="980" y="121" fill="#b91c1c">4s</text>
+  <text class="tiny" x="1014" y="121" fill="#b91c1c" font-weight="700">t₂</text>
+
+  <!-- Spacing descriptions under track -->
+  <text class="tiny" x="698" y="153" fill="#15803d">间距变大 → 加速</text>
+  <text class="tiny" x="862" y="153" fill="#b91c1c">间距变小 → 减速</text>
+
+  <!-- U-turn arrow at t2 going back left to t3 -->
+  <path d="M 1020 135 C 1034 142 1034 154 1018 156 L 972 156" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <circle cx="986" cy="156" r="4" fill="#7c3aed"/>
+  <text class="tiny" x="1032" y="156" fill="#6d28d9" font-weight="700">掉头</text>
+
+  <!-- Tier 2 & 3 Shared-Time-Axis Container -->
+  <rect class="subbox" x="597" y="176" width="481" height="348"/>
+
+  <!-- Translucent Vertical Phase Bands spanning both x-t and v-t -->
+  <rect x="640" y="184" width="195" height="332" fill="#dcfce7" fill-opacity="0.42"/>
+  <rect x="835" y="184" width="130" height="332" fill="#fee2e2" fill-opacity="0.42"/>
+  <rect x="965" y="184" width="78" height="332" fill="#f3e8ff" fill-opacity="0.48"/>
+
+  <!-- Phase band headers -->
+  <text class="small" x="737" y="201" text-anchor="middle" fill="#15803d" font-weight="700">① a 减小，v 仍增大</text>
+  <text class="small" x="900" y="201" text-anchor="middle" fill="#b91c1c" font-weight="700">② 正向匀减速</text>
+  <text class="small" x="1004" y="201" text-anchor="middle" fill="#6d28d9" font-weight="700">③ 反向加速</text>
+
+  <!-- Shared Vertical Time Alignment Lines (t1 = 835, t2 = 965, t3 = 1043) -->
+  <line x1="835" y1="208" x2="835" y2="516" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <line x1="965" y1="208" x2="965" y2="516" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <line x1="1043" y1="208" x2="1043" y2="516" stroke="#a855f7" stroke-width="1.1" stroke-dasharray="3 4"/>
+
+  <!-- ===== MIDDLE GRAPH: x-t Graph (t-axis y=332, exact integral shifted +17) ===== -->
+  <line x1="640" y1="338" x2="640" y2="206" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowAxis)"/>
+  <line x1="632" y1="332" x2="1064" y2="332" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowAxis)"/>
+  <text class="math" x="611" y="218" fill="#0f172a">x</text>
+  <text class="tiny" x="628" y="344" fill="#334155">O</text>
+  <text class="tiny" x="1055" y="345" fill="#334155" font-weight="700">t</text>
+
+  <!-- Exact x-t polylines (y_old + 17) -->
+  <polyline fill="none" stroke="#16a34a" stroke-width="3" points="640.0,332.0 649.8,331.8 659.5,331.1 669.2,330.1 679.0,328.6 688.8,326.7 698.5,324.5 708.2,321.9 718.0,319.0 727.8,315.8 737.5,312.3 747.2,308.5 757.0,304.5 766.8,300.2 776.5,295.6 786.2,290.9 796.0,285.9 805.8,280.8 815.5,275.5 825.2,270.1 835.0,264.5"/>
+  <polyline fill="none" stroke="#dc2626" stroke-width="3" points="835.0,264.5 841.5,260.8 848.0,257.4 854.5,254.1 861.0,251.0 867.5,248.1 874.0,245.4 880.5,242.8 887.0,240.5 893.5,238.3 900.0,236.4 906.5,234.6 913.0,233.0 919.5,231.6 926.0,230.4 932.5,229.3 939.0,228.5 945.5,227.8 952.0,227.4 958.5,227.1 965.0,227.0"/>
+  <polyline fill="none" stroke="#7c3aed" stroke-width="3" points="965.0,227.0 971.5,227.1 978.0,227.4 984.5,227.8 991.0,228.5 997.5,229.3 1004.0,230.4 1010.5,231.6 1017.0,233.0 1023.5,234.6 1030.0,236.4 1036.5,238.3 1043.0,240.5"/>
+
+  <!-- Key markers & annotations on x-t -->
+  <circle cx="835" cy="264.5" r="3.8" fill="#0f172a"/>
+  <line x1="944" y1="227" x2="986" y2="227" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <circle cx="965" cy="227" r="4.5" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>
+
+  <text class="tiny" x="652" y="268" fill="#15803d" font-weight="700">x-t 图像：越来越陡</text>
+  <text class="tiny" x="652" y="283" fill="#166534">（切线斜率 v 持续变大）</text>
+  <text class="tiny" x="850" y="220" fill="#b91c1c" font-weight="700">最远点：斜率 v = 0</text>
+  <text class="tiny" x="974" y="258" fill="#6d28d9" font-weight="700">开始折返</text>
+
+  <!-- Connector Pill between x-t and v-t -->
+  <rect x="652" y="348" width="386" height="22" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text class="tiny" x="845" y="363" text-anchor="middle" fill="#1e3a8a" font-weight="700">↓ 对齐观察：上图切线斜率 = 下图纵坐标高度（x-t 斜率是 v，v-t 斜率是 a） ↓</text>
+
+  <!-- ===== BOTTOM GRAPH: v-t Graph (t-axis y=464, exact derivative shifted +6) ===== -->
+  <line x1="640" y1="518" x2="640" y2="376" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowAxis)"/>
+  <line x1="632" y1="464" x2="1064" y2="464" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowAxis)"/>
+  <text class="math" x="611" y="388" fill="#0f172a">v</text>
+  <text class="tiny" x="628" y="476" fill="#334155">O</text>
+  <text class="tiny" x="822" y="478" fill="#334155" font-weight="700">t₁</text>
+  <text class="tiny" x="971" y="457" fill="#b91c1c" font-weight="700">t₂</text>
+  <text class="tiny" x="1038" y="457" fill="#6d28d9" font-weight="700">t₃</text>
+  <text class="tiny" x="1055" y="477" fill="#334155" font-weight="700">t</text>
+
+  <!-- Exact v-t polylines (y_old + 6) -->
+  <polyline fill="none" stroke="#16a34a" stroke-width="3" points="640.0,464.0 649.8,457.5 659.5,451.3 669.2,445.3 679.0,439.6 688.8,434.1 698.5,428.9 708.2,423.9 718.0,419.1 727.8,414.6 737.5,410.4 747.2,406.4 757.0,402.6 766.8,399.1 776.5,395.9 786.2,392.8 796.0,390.1 805.8,387.6 815.5,385.3 825.2,383.3 835.0,381.5"/>
+  <polyline fill="none" stroke="#dc2626" stroke-width="3" points="835.0,381.5 841.5,385.6 848.0,389.8 854.5,393.9 861.0,398.0 867.5,402.1 874.0,406.2 880.5,410.4 887.0,414.5 893.5,418.6 900.0,422.8 906.5,426.9 913.0,431.0 919.5,435.1 926.0,439.2 932.5,443.4 939.0,447.5 945.5,451.6 952.0,455.8 958.5,459.9 965.0,464.0"/>
+  <polyline fill="none" stroke="#7c3aed" stroke-width="3" points="965.0,464.0 971.5,468.1 978.0,472.2 984.5,476.4 991.0,480.5 997.5,484.6 1004.0,488.8 1010.5,492.9 1017.0,497.0 1023.5,501.1 1030.0,505.2 1036.5,509.4 1043.0,513.5"/>
+
+  <!-- Tangent ticks on green v-t curve -->
+  <line x1="664" y1="452" x2="698" y2="429" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <circle cx="679" cy="439.6" r="3.2" fill="#15803d"/>
+  <line x1="762" y1="399" x2="808" y2="387" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <circle cx="786.2" cy="392.8" r="3.2" fill="#15803d"/>
+
+  <!-- Key points on v-t -->
+  <circle cx="835" cy="381.5" r="3.8" fill="#0f172a"/>
+  <circle cx="965" cy="464" r="4.8" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>
+
+  <!-- Clean in-band labels on v-t (zero overlaps) -->
+  <text class="tiny" x="712" y="438" fill="#15803d" font-weight="700">切线变缓（a 减小仍 &gt; 0）</text>
+  <text class="tiny" x="712" y="453" fill="#166534">v、a 同正 → 仍在加速</text>
+
+  <text class="tiny" x="888" y="395" fill="#b91c1c" font-weight="700">v &gt; 0，a &lt; 0</text>
+  <text class="tiny" x="888" y="410" fill="#991b1b">异号减速</text>
+
+  <text class="tiny" x="840" y="492" fill="#b91c1c" font-weight="700">t₂ 处 v = 0，斜率 a ≠ 0</text>
+  <line x1="948" y1="484" x2="961" y2="469" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2 2"/>
+
+  <text class="tiny" x="840" y="510" fill="#6d28d9" font-weight="700">t₂→t₃：v、a 同负（加速）</text>
+  <line x1="961" y1="506" x2="996" y2="492" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="2 2"/>
+</svg>

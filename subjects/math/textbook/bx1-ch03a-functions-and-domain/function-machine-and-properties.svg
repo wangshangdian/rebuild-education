@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" width="1160" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">函数机器、单调性与奇偶对称全景直觉图</title>
+  <desc id="desc">左栏展示函数作为带定义域围栏的输入输出机器及多对一合法与一对多非法对比；中栏展示单调递增的全称量词几何含义及反比例函数两段不能用并集连接的反例；右栏展示偶函数关于 y 轴对称与奇函数关于原点对称及过原点的几何特征。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 12; }
+      .subcard { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.2; rx: 8; }
+      .h1 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+      .h2 { font-family: "Noto Sans CJK SC", sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .txt { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; fill: #334155; }
+      .small { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11px; fill: #475569; }
+      .tiny { font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; fill: #64748b; }
+      .blue { fill: #1d4ed8; }
+      .indigo { fill: #4338ca; }
+      .green { fill: #15803d; }
+      .amber { fill: #b45309; }
+      .rose { fill: #be123c; }
+    </style>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1160" height="520"/>
+
+  <!-- ================= PANEL 1: FUNCTION MACHINE ================= -->
+  <rect class="panel" x="20" y="20" width="376" height="480"/>
+  <text class="h1" x="40" y="52">一、函数机器：定义域是安检门</text>
+  <text class="small" x="40" y="72">f(x) 不是“f 乘 x”，而是输入经规则 f 吐出唯一输出</text>
+
+  <rect class="subcard" x="38" y="88" width="340" height="196"/>
+
+  <rect x="50" y="108" width="90" height="72" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+  <text class="h2 blue" x="95" y="130" text-anchor="middle">定义域 A</text>
+  <text class="small blue" x="95" y="149" text-anchor="middle">安全围栏</text>
+  <text class="small blue" x="95" y="167" text-anchor="middle">t ∈ [0, 5]</text>
+
+  <line x1="140" y1="144" x2="162" y2="144" stroke="#2563eb" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+  <rect x="164" y="102" width="90" height="84" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.8"/>
+  <text class="h2 indigo" x="209" y="128" text-anchor="middle">规则 f</text>
+  <text class="small indigo" x="209" y="149" text-anchor="middle">x(t)=10t-t²</text>
+  <text class="tiny indigo" x="209" y="169" text-anchor="middle">唯一输出</text>
+
+  <line x1="254" y1="144" x2="276" y2="144" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+  <rect x="278" y="108" width="88" height="72" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+  <text class="h2 green" x="322" y="130" text-anchor="middle">值域 C</text>
+  <text class="small green" x="322" y="149" text-anchor="middle">输出集合</text>
+  <text class="small green" x="322" y="167" text-anchor="middle">[0, 25]</text>
+
+  <rect x="50" y="206" width="316" height="64" rx="7" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text class="h2 rose" x="64" y="229">围栏拦截：t = 6 ∉ [0, 5]</text>
+  <text class="small rose" x="64" y="249">刹车已停稳，若强行代入会算出“倒车位移”</text>
+  <text class="tiny" x="64" y="264">→ 同一函数由「定义域 + 对应关系」共同锁定</text>
+
+  <!-- Bottom comparison -->
+  <rect class="subcard" x="38" y="300" width="164" height="180"/>
+  <text class="h2 green" x="120" y="324" text-anchor="middle">合法：多对一</text>
+  <text class="tiny" x="120" y="342" text-anchor="middle">如 y = x²（输出唯一）</text>
+  <ellipse cx="76" cy="402" rx="26" ry="44" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <ellipse cx="164" cy="402" rx="26" ry="44" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <circle cx="80" cy="382" r="4" fill="#2563eb"/>
+  <text class="tiny blue" x="72" y="386" text-anchor="end">-2</text>
+  <circle cx="80" cy="422" r="4" fill="#2563eb"/>
+  <text class="tiny blue" x="72" y="426" text-anchor="end">2</text>
+  <circle cx="160" cy="402" r="4.5" fill="#16a34a"/>
+  <text class="tiny green" x="170" y="406">4</text>
+  <line x1="85" y1="384" x2="152" y2="400" stroke="#16a34a" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+  <line x1="85" y1="420" x2="152" y2="404" stroke="#16a34a" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+  <text class="small green" x="120" y="468" text-anchor="middle">每个输入只有 1 支箭</text>
+
+  <rect class="subcard" x="214" y="300" width="164" height="180"/>
+  <text class="h2 rose" x="296" y="324" text-anchor="middle">非法：一对多</text>
+  <text class="tiny" x="296" y="342" text-anchor="middle">如 x² + y² = 1（分身）</text>
+  <ellipse cx="252" cy="402" rx="26" ry="44" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <ellipse cx="340" cy="402" rx="26" ry="44" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2"/>
+  <circle cx="256" cy="402" r="4.5" fill="#2563eb"/>
+  <text class="tiny blue" x="247" y="406" text-anchor="end">0</text>
+  <circle cx="336" cy="382" r="4" fill="#e11d48"/>
+  <text class="tiny rose" x="346" y="386">1</text>
+  <circle cx="336" cy="422" r="4" fill="#e11d48"/>
+  <text class="tiny rose" x="346" y="426">-1</text>
+  <line x1="261" y1="400" x2="328" y2="384" stroke="#e11d48" stroke-width="1.6" marker-end="url(#arrRose)"/>
+  <line x1="261" y1="404" x2="328" y2="420" stroke="#e11d48" stroke-width="1.6" marker-end="url(#arrRose)"/>
+  <text class="small rose" x="296" y="468" text-anchor="middle">同输入对应 2 个输出</text>
+
+  <!-- ================= PANEL 2: MONOTONICITY ================= -->
+  <rect class="panel" x="412" y="20" width="356" height="480"/>
+  <text class="h1" x="432" y="52">二、单调性：把“往上走”译成 ∀</text>
+  <text class="small" x="432" y="72">∀ x₁, x₂ ∈ I，当 x₁ &lt; x₂ 时恒有 f(x₁) &lt; f(x₂)</text>
+
+  <rect class="subcard" x="430" y="88" width="320" height="224"/>
+  <line x1="450" y1="282" x2="736" y2="282" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrSlate)"/>
+  <line x1="472" y1="296" x2="472" y2="104" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrSlate)"/>
+  <text class="tiny" x="734" y="297" text-anchor="end">x</text>
+  <text class="tiny" x="480" y="114">y = f(x)</text>
+
+  <line x1="547.6" y1="282" x2="547.6" y2="241.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="472" y1="241.9" x2="547.6" y2="241.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="659.6" y1="282" x2="659.6" y2="186.6" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="472" y1="186.6" x2="659.6" y2="186.6" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <path d="M 488.8 256.5 L 494.4 255.7 L 500.0 254.7 L 505.6 253.6 L 511.2 252.4 L 516.8 251.1 L 522.4 249.7 L 528.0 248.1 L 533.6 246.5 L 539.2 244.7 L 544.8 242.9 L 550.4 240.9 L 556.0 238.9 L 561.6 236.8 L 567.2 234.6 L 572.8 232.3 L 578.4 229.9 L 584.0 227.4 L 589.6 224.9 L 595.2 222.2 L 600.8 219.5 L 606.4 216.8 L 612.0 213.9 L 617.6 211.0 L 623.2 208.0 L 628.8 204.9 L 634.4 201.7 L 640.0 198.5 L 645.6 195.2 L 651.2 191.8 L 656.8 188.4 L 662.4 184.9 L 668.0 181.3 L 673.6 177.7 L 679.2 174.0 L 684.8 170.2 L 690.4 166.4 L 696.0 162.5 L 701.6 158.5 L 707.2 154.5 L 712.8 150.4" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <circle cx="547.6" cy="241.9" r="4.5" fill="#2563eb"/>
+  <circle cx="659.6" cy="186.6" r="4.5" fill="#16a34a"/>
+
+  <text class="small blue" x="547.6" y="298" text-anchor="middle" font-weight="700">x₁</text>
+  <text class="small green" x="659.6" y="298" text-anchor="middle" font-weight="700">x₂</text>
+  <text class="tiny blue" x="466" y="245.9" text-anchor="end" font-weight="700">f(x₁)</text>
+  <text class="tiny green" x="466" y="190.6" text-anchor="end" font-weight="700">f(x₂)</text>
+
+  <line x1="553.6" y1="241.9" x2="655.6" y2="241.9" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrBlue)"/>
+  <line x1="659.6" y1="235.9" x2="659.6" y2="194.6" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arrGreen)"/>
+  <text class="tiny blue" x="603.6" y="256.9" text-anchor="middle" font-weight="700">x₂ &gt; x₁</text>
+  <text class="tiny green" x="667.6" y="218.3" font-weight="700">f(x₂)&gt;f(x₁)</text>
+  <text class="small indigo" x="634" y="114" text-anchor="middle" font-weight="700">任意两点都成立，绝非只看特例</text>
+
+  <!-- Bottom Trap Card -->
+  <rect x="430" y="324" width="320" height="156" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text class="h2 rose" x="444" y="347">经典陷阱：两段递减区间不能用 ∪ 并起来</text>
+  <rect x="444" y="357" width="132" height="112" rx="6" fill="#ffffff" stroke="#fecdd3" stroke-width="1"/>
+  <line x1="452" y1="412" x2="568" y2="412" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrSlate)"/>
+  <line x1="510" y1="462" x2="510" y2="364" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrSlate)"/>
+  <path d="M 520.1 364.4 L 523.0 375.0 L 525.8 381.7 L 528.7 386.4 L 531.6 389.8 L 534.5 392.4 L 537.4 394.5 L 540.2 396.1 L 543.1 397.5 L 546.0 398.7 L 548.9 399.7 L 551.8 400.5 L 554.6 401.2 L 557.5 401.9 L 560.4 402.5 L 563.3 403.0 L 566.2 403.5 L 569.0 403.9 L 571.9 404.2 L 574.8 404.6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 499.9 459.6 L 497.0 449.0 L 494.2 442.3 L 491.3 437.6 L 488.4 434.2 L 485.5 431.6 L 482.6 429.5 L 479.8 427.9 L 476.9 426.5 L 474.0 425.3 L 471.1 424.3 L 468.2 423.5 L 465.4 422.8 L 462.5 422.1 L 459.6 421.5 L 456.7 421.0 L 453.8 420.5 L 451.0 420.1 L 448.1 419.8 L 445.2 419.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="486" cy="432" r="4" fill="#e11d48"/>
+  <circle cx="534" cy="392" r="4" fill="#e11d48"/>
+  <line x1="486" y1="432" x2="534" y2="392" stroke="#e11d48" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <text class="tiny rose" x="466" y="452" text-anchor="middle" font-weight="700">(-1,-1)</text>
+  <text class="tiny rose" x="546" y="382" text-anchor="middle" font-weight="700">(1,1)</text>
+
+  <text class="small" x="588" y="378" font-weight="700">反例：f(x) = 1/x</text>
+  <text class="small" x="588" y="400">取 x₁ = -1 &lt; x₂ = 1</text>
+  <text class="small rose" x="588" y="421" font-weight="700">却有 f(-1) = -1 &lt; f(1) = 1</text>
+  <text class="tiny" x="588" y="444">写单调递减区间时必须用</text>
+  <text class="tiny rose" x="588" y="460" font-weight="700">“和”或逗号隔开，禁用 ∪</text>
+
+  <!-- ================= PANEL 3: PARITY ================= -->
+  <rect class="panel" x="784" y="20" width="356" height="480"/>
+  <text class="h1" x="804" y="52">三、奇偶性：先对称定义域，再看图</text>
+  <text class="small" x="804" y="72">前提：定义域必须关于原点对称（x ∈ D ⇒ -x ∈ D）</text>
+
+  <!-- Top: Even Function -->
+  <rect class="subcard" x="802" y="88" width="320" height="186"/>
+  <text class="h2 blue" x="816" y="110">偶函数：f(-x) = f(x)（关于 y 轴对称）</text>
+  <line x1="842" y1="214" x2="1084" y2="214" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrSlate)"/>
+  <line x1="962" y1="242" x2="962" y2="120" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrBlue)"/>
+  <text class="tiny" x="1082" y="228" text-anchor="end">x</text>
+  <text class="tiny blue" x="970" y="130">对称轴 y</text>
+  <path d="M 888.2 163.1 L 891.8 169.1 L 895.4 174.9 L 899.0 180.3 L 902.6 185.4 L 906.2 190.3 L 909.8 194.8 L 913.4 199.0 L 917.0 203.0 L 920.6 206.6 L 924.2 209.9 L 927.8 213.0 L 931.4 215.7 L 935.0 218.1 L 938.6 220.2 L 942.2 222.0 L 945.8 223.5 L 949.4 224.7 L 953.0 225.7 L 956.6 226.3 L 960.2 226.6 L 963.8 226.6 L 967.4 226.3 L 971.0 225.7 L 974.6 224.7 L 978.2 223.5 L 981.8 222.0 L 985.4 220.2 L 989.0 218.1 L 992.6 215.7 L 996.2 213.0 L 999.8 209.9 L 1003.4 206.6 L 1007.0 203.0 L 1010.6 199.0 L 1014.2 194.8 L 1017.8 190.3 L 1021.4 185.4 L 1025.0 180.3 L 1028.6 174.9 L 1032.2 169.1 L 1035.8 163.1" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <line x1="908.0" y1="192.6" x2="1016.0" y2="192.6" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <circle cx="908.0" cy="192.6" r="4.5" fill="#2563eb"/>
+  <circle cx="1016.0" cy="192.6" r="4.5" fill="#2563eb"/>
+  <text class="tiny blue" x="900.0" y="196.6" text-anchor="end" font-weight="700">(-a, f(-a))</text>
+  <text class="tiny blue" x="1024.0" y="196.6" font-weight="700">(a, f(a))</text>
+  <text class="tiny" x="962" y="262" text-anchor="middle">左右两半完全折叠重合；对称区间单调性相反</text>
+
+  <!-- Bottom: Odd Function -->
+  <rect class="subcard" x="802" y="288" width="320" height="192"/>
+  <text class="h2 green" x="816" y="310">奇函数：f(-x) = -f(x)（关于原点对称）</text>
+  <line x1="842" y1="392" x2="1084" y2="392" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrSlate)"/>
+  <line x1="962" y1="450" x2="962" y2="322" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrSlate)"/>
+  <text class="tiny" x="1082" y="406" text-anchor="end">x</text>
+  <text class="tiny" x="970" y="332">y</text>
+  <path d="M 893.2 444.1 L 896.0 438.0 L 898.8 432.4 L 901.6 427.3 L 904.4 422.6 L 907.2 418.3 L 910.0 414.5 L 912.8 411.1 L 915.6 408.0 L 918.4 405.3 L 921.2 402.9 L 924.0 400.8 L 926.8 399.0 L 929.6 397.4 L 932.4 396.1 L 935.2 395.1 L 938.0 394.2 L 940.8 393.5 L 943.6 393.0 L 946.4 392.6 L 949.2 392.3 L 952.0 392.2 L 954.8 392.1 L 957.6 392.0 L 960.4 392.0 L 963.2 392.0 L 966.0 392.0 L 968.8 391.9 L 971.6 391.9 L 974.4 391.7 L 977.2 391.4 L 980.0 391.1 L 982.8 390.6 L 985.6 389.9 L 988.4 389.1 L 991.2 388.0 L 994.0 386.8 L 996.8 385.3 L 999.6 383.5 L 1002.4 381.4 L 1005.2 379.1 L 1008.0 376.4 L 1010.8 373.4 L 1013.6 370.0 L 1016.4 366.2 L 1019.2 362.1 L 1022.0 357.4 L 1024.8 352.4 L 1027.6 346.8 L 1030.4 340.8" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+  <line x1="909.2" y1="415.6" x2="1014.8" y2="368.4" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <circle cx="909.2" cy="415.6" r="4.5" fill="#16a34a"/>
+  <circle cx="1014.8" cy="368.4" r="4.5" fill="#16a34a"/>
+  <circle cx="962" cy="392" r="4.5" fill="#d97706"/>
+  <text class="tiny green" x="901.2" y="419.6" text-anchor="end" font-weight="700">(-a, -f(a))</text>
+  <text class="tiny green" x="1022.8" y="372.4" font-weight="700">(a, f(a))</text>
+  <text class="tiny amber" x="972" y="408" font-weight="700">0∈D 必过(0,0)</text>
+  <text class="tiny" x="962" y="470" text-anchor="middle">绕原点转 180° 重合；对称区间单调性相同</text>
+</svg>
