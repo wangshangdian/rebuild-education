@@ -1,8 +1,8 @@
-# 数理化跨科联读与打破目录顺序路线地图
+# 数理化跨科联读参考地图（可选延伸）
 
-**状态：** 初始工作版本（`Draft`，供后续各轮作者直接互引与规划批次；尚无真实学习者试测数据）  
-**创建日期：** 2026-12-29  
-**上游依据：** [CATALOG-MPC.md](CATALOG-MPC.md)（教育部 2020 年修订课标与 2019 人教版目录核对）、[EXPERIENCE-PRINCIPLES.md](EXPERIENCE-PRINCIPLES.md)（学习体验原则）、第一批总编审阅意见（Season 2「从描述到预言」跨科蓝图）  
+**状态：** 可选联读参考（`Draft`；主导航与正式排期请以 [INDEX-MPC.md](INDEX-MPC.md) 及 [2026-12-30 架构定案](../decisions/2026-12-30-modular-dual-index-gaokao-priority.md) 为准）  
+**定位说明：** 经 2026-12-30 决策定案，数理化三科**各自独立成体系、支持在读学生空降阅读**，不再强行跨科绑定学习顺序；本文件保留的 8 条跨科暗线仅作为**可选跳转与灵感互引**，不构成任何学科的前置门槛。  
+**上游依据：** [CATALOG-MPC.md](CATALOG-MPC.md)（教育部 2020 年修订课标与 2019 人教版目录核对）、[EXPERIENCE-PRINCIPLES.md](EXPERIENCE-PRINCIPLES.md)（学习体验原则）  
 **文风约定：** 遵循 `docs/ORIGIN.md` 的克制叙事基调——用概念自身的血缘吸引读者，不堆砌教辅口号或无关故事。
 
 ---
